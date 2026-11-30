@@ -1,14 +1,41 @@
 {
   "server": {
+    "audio": {
+      "ffmpeg_not_found": {
+        "en": "FFmpeg library not found",
+        "fr": "Bibliothèque FFmpeg non trouvée"
+      }
+    },
     "settings": {},
     "net": {},
     "git": {},
+    "gitea": {
+      
+    },
     "burrito": {},
     "i18n": {},
     "temp": {
       "temp_file_read_error": {
         "en": "Could not read temp file: {}",
         "fr": "Impossible de lire fichier temporaire : {}"
+      },
+      "temp_file_write_error": {
+        "en": "Could not write temp file: {}",
+        "fr": "Impossible d'écrire fichier temporaire : {}"
+      }
+    },
+    "general" :{
+      "ok": {
+        "en": "Ok",
+        "fr": "Ok"
+      },
+      "bad_repo_or_ingredient_path": {
+        "en": "Bad repo or ingredient path",
+        "fr": "Mauvais chemin de dépôt ou d'ingrédient"
+      },
+      "offline_mode" : {
+        "en": "Currently in offline mode (Internet access disabled)",
+        "fr": "Actuellement en mode hors ligne (accès Internet coupé)"
       }
     }
   },
