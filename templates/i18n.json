@@ -6,13 +6,58 @@
         "fr": "Bibliothèque FFmpeg non trouvée"
       }
     },
-    "settings": {},
-    "net": {},
-    "git": {},
-    "gitea": {
-      
+    "settings": {
+      "user_settings_write_error": {
+        "en": "Could not write out user settings: {}",
+        "fr": "Impossible d'écrire les paramètres utilisateur : {}"
+      }
     },
-    "burrito": {},
+    "git": {
+      "repo_dir_not_git": {
+        "en": "Repo directory '{}' does not exist or does not contain a .git directory",
+        "fr": "Le dossier de dépôt '{}' n'existe pas ou ne contient pas de dossier .git"
+      },
+      "repo_open_error": {
+        "en": "Could not open repo: {}",
+        "fr": "Impossible d'ouvrir le dépôt : {}"
+      },
+      "ingredients_dir_create_error": {
+        "en": "Could not create ingredients directory for repo: {}",
+        "fr": "Impossible de créer le dossier d'ingrédients du dépôt : {}"
+      },
+      "language_name_not_found": {
+        "en": "Unable to find language name: {}: {}",
+        "fr": "Impossible de trouver le nom de la langue : {} : {}"
+      },
+      "new_repo_paths_error": {
+        "en": "Could not get new repo paths: {}",
+        "fr": "Impossible d'obtenir les chemins du nouveau dépôt : {}"
+      },
+      "metadata_template_load_error": {
+        "en": "Could not load metadata template as string: {}",
+        "fr": "Impossible de charger le modèle de métadonnées en tant que chaîne : {}"
+      },
+      "metadata_template_write_error": {
+        "en": "Could not write metadata template to repo: {}",
+        "fr": "Impossible d'écrire le modèle de métadonnées dans le dépôt : {}"
+      }
+    },
+    "gitea": {
+      "response_not_json": {
+        "en": "Could not serve Gitea server response as JSON string: {}",
+        "fr": "Impossible de fournir la réponse du serveur Gitea sous forme de chaîne JSON : {}"
+      },
+      "server_read_error": {
+        "en": "Could not read from Gitea server: {}",
+        "fr": "Impossible de lire depuis le serveur Gitea : {}"
+      }
+    },
+    "burrito": {
+      "backup_file_write_error": {
+        "en": "Could not write backup file: {}",
+        "fr": "Impossible d'écrire le fichier de sauvegarde : {}"
+      }
+    },
     "i18n": {},
     "temp": {
       "temp_file_read_error": {
@@ -24,7 +69,7 @@
         "fr": "Impossible d'écrire fichier temporaire : {}"
       }
     },
-    "general" :{
+    "general": {
       "ok": {
         "en": "Ok",
         "fr": "Ok"
@@ -33,9 +78,49 @@
         "en": "Bad repo or ingredient path",
         "fr": "Mauvais chemin de dépôt ou d'ingrédient"
       },
-      "offline_mode" : {
+      "offline_mode": {
         "en": "Currently in offline mode (Internet access disabled)",
         "fr": "Actuellement en mode hors ligne (accès Internet coupé)"
+      },
+      "app_state_write_error": {
+        "en": "Could not write app state: '{}'",
+        "fr": "Impossible d'écrire l'état de l'application : '{}'"
+      },
+      "repo_not_found": {
+        "en": "Repo not found: {}",
+        "fr": "Dépôt non trouvé : {}"
+      },
+      "directory_read_error": {
+        "en": "Could not read directory {} : {}",
+        "fr": "Impossible de lire le dossier {} : {}"
+      },
+      "target_parent_dirs_create_error": {
+        "en": "Could not create target parent directories: {}",
+        "fr": "Impossible de créer les dossiers parents de destination : {}"
+      },
+      "content_dirs_create_error": {
+        "en": "Could not create local content directories: {}",
+        "fr": "Impossible de créer les dossiers de contenu local : {}"
+      },
+      "unknown_endpoint_name": {
+        "en": "Unknown Gitea endpoint name: {}",
+        "fr": "Nom de point d'accès Gitea inconnu : {}"
+      },
+      "metadata_parse_error": {
+        "en": "Could not parse metadata: {}",
+        "fr": "Impossible d'analyser les métadonnées : {}"
+      },
+      "metadata_load_error": {
+        "en": "Could not load metadata as string: {}",
+        "fr": "Impossible de charger les métadonnées en tant que chaîne : {}"
+      },
+      "metadata_to_json_error": {
+        "en": "Could not make metadata as JSON: {}",
+        "fr": "Impossible de convertir les métadonnées en JSON : {}"
+      },
+      "metadata_write_error": {
+        "en": "Could not write metadata to repo: {}",
+        "fr": "Impossible d'écrire les métadonnées dans le dépôt : {}"
       }
     }
   },
