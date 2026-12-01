@@ -1787,6 +1787,52 @@
       "OK": {
         "en": "OK",
         "fr": "OK"
+      },
+      "details": {
+        "en": "Details",
+        "es": "Detalles",
+        "fr": "Détails",
+        "id": "Detail"
+      },
+
+      "abbreviation": {
+        "en": "Abbreviation",
+        "es": "Abreviatura",
+        "fr": "Abréviation",
+        "id": "Singkatan"
+      },
+      "repo_name": {
+        "en": "Name",
+        "es": "Nombre",
+        "fr": "Nom",
+        "id": "Nama"
+      },
+      "description": {
+        "en": "Description",
+        "es": "Descripción",
+        "fr": "Description",
+        "id": "Deskripsi"
+      },
+
+      "dateUdapted": {
+        "en": "Last update",
+        "fr": "Dernière mise à jour"
+      },
+      "error_data": {
+        "en": "Error fetching data",
+        "fr": "Erreur lors de la récupération des données"
+      },
+      "edit_mode": {
+        "en": "Edit mode",
+        "es": "Modo de edición",
+        "fr": "Mode édition",
+        "id": "Mode edit"
+      },
+      "save": {
+        "en": "Save",
+        "es": "Guardar",
+        "fr": "Enregistrer",
+        "id": "Simpan"
       }
     }
   },
