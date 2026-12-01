@@ -4,12 +4,92 @@
       "ffmpeg_not_found": {
         "en": "FFmpeg library not found",
         "fr": "Bibliothèque FFmpeg non trouvée"
+      },
+      "project_not_found": {
+        "en": "Project not found: {} ({})",
+        "fr": "Projet non trouvé : {} ({})"
+      },
+      "invalid_project_json": {
+        "en": "Invalid project JSON: {}",
+        "fr": "JSON de projet invalide : {}"
+      },
+      "project_no_tracks": {
+        "en": "Project has no tracks",
+        "fr": "Le projet n'a aucune piste"
+      },
+      "main_track_no_id": {
+        "en": "Main track has no ID",
+        "fr": "La piste principale n'a pas d'identifiant"
+      },
+      "main_track_no_edl": {
+        "en": "Main track has no EDL",
+        "fr": "La piste principale n'a pas de liste de montage (EDL)"
+      },
+      "nothing_to_compile": {
+        "en": "Nothing to compile (no audio segments)",
+        "fr": "Rien à compiler (aucun segment audio)"
+      },
+      "ffmpeg_spawn_error": {
+        "en": "FFmpeg spawn error: {}",
+        "fr": "Erreur de lancement de FFmpeg : {}"
+      },
+      "ffmpeg_iter_error": {
+        "en": "FFmpeg iteration error: {}",
+        "fr": "Erreur d'itération de FFmpeg : {}"
+      },
+      "mp3_create_error": {
+        "en": "Failed to create mp3: {}",
+        "fr": "Échec de création du mp3 : {}"
+      },
+      "audio_content_not_found": {
+        "en": "Audio content not found: {} ({})",
+        "fr": "Contenu audio non trouvé : {} ({})"
+      },
+      "no_paragraph_mp3": {
+        "en": "Nothing to compile: no paragraph mp3 found for chapter {} in {}",
+        "fr": "Rien à compiler : aucun mp3 de paragraphe trouvé pour le chapitre {} dans {}"
+      },
+      "concat_list_write_error": {
+        "en": "Could not write concat list: {}",
+        "fr": "Impossible d'écrire la liste de concaténation : {}"
       }
     },
     "settings": {
       "user_settings_write_error": {
         "en": "Could not write out user settings: {}",
         "fr": "Impossible d'écrire les paramètres utilisateur : {}"
+      },
+      "no_language_code": {
+        "en": "No language code found",
+        "fr": "Aucun code de langue trouvé"
+      },
+      "bad_language_code": {
+        "en": "Bad language code: {}",
+        "fr": "Mauvais code de langue : {}"
+      },
+      "css_rewrite_error": {
+        "en": "Could not rewrite CSS: {}",
+        "fr": "Impossible de réécrire le CSS : {}"
+      },
+      "dev_setting_not_found": {
+        "en": "Dev setting '{}' not found",
+        "fr": "Paramètre de développement '{}' non trouvé"
+      },
+      "no_auth_request": {
+        "en": "No auth request record found for {}",
+        "fr": "Aucun enregistrement de demande d'authentification trouvé pour {}"
+      },
+      "invalid_client_code": {
+        "en": "Invalid client code for {}",
+        "fr": "Code client invalide pour {}"
+      },
+      "language_settings_parse_error": {
+        "en": "Could not parse language settings as JSON array: {}",
+        "fr": "Impossible d'analyser les paramètres de langue en tant que tableau JSON : {}"
+      },
+      "typography_settings_parse_error": {
+        "en": "Could not parse typography settings as JSON object: {}",
+        "fr": "Impossible d'analyser les paramètres de typographie en tant qu'objet JSON : {}"
       }
     },
     "git": {
@@ -40,6 +120,230 @@
       "metadata_template_write_error": {
         "en": "Could not write metadata template to repo: {}",
         "fr": "Impossible d'écrire le modèle de métadonnées dans le dépôt : {}"
+      },
+      "commit_error": {
+        "en": "Could not commit: {}",
+        "fr": "Impossible de valider (commit) : {}"
+      },
+      "updated_metadata_write_error": {
+        "en": "Could not write updated metadata to repo: {}",
+        "fr": "Impossible d'écrire les métadonnées mises à jour dans le dépôt : {}"
+      },
+      "invalid_remote_name": {
+        "en": "Remote name contains invalid characters",
+        "fr": "Le nom du dépôt distant contient des caractères invalides"
+      },
+      "remote_add_error": {
+        "en": "Could not add remote to repo: {}",
+        "fr": "Impossible d'ajouter le dépôt distant au dépôt : {}"
+      },
+      "remote_delete_error": {
+        "en": "Could not delete remote from repo: {}",
+        "fr": "Impossible de supprimer le dépôt distant du dépôt : {}"
+      },
+      "branches_list_error": {
+        "en": "Could not list branches for repo: {}",
+        "fr": "Impossible de lister les branches du dépôt : {}"
+      },
+      "remotes_list_error": {
+        "en": "Could not list remotes for repo: {}",
+        "fr": "Impossible de lister les dépôts distants du dépôt : {}"
+      },
+      "clone_error": {
+        "en": "Could not clone repo: {}",
+        "fr": "Impossible de cloner le dépôt : {}"
+      },
+      "clone_branch_error": {
+        "en": "Could not clone branch {}: {}",
+        "fr": "Impossible de cloner la branche {} : {}"
+      },
+      "gitignore_write_error": {
+        "en": "Could not write gitignore to repo: {}",
+        "fr": "Impossible d'écrire le gitignore dans le dépôt : {}"
+      },
+      "gitignore_template_load_error": {
+        "en": "Could not load gitignore template as string: {}",
+        "fr": "Impossible de charger le modèle gitignore en tant que chaîne : {}"
+      },
+      "src_repo_delete_error": {
+        "en": "Could not delete source repo: {}",
+        "fr": "Impossible de supprimer le dépôt source : {}"
+      },
+      "src_repo_not_found": {
+        "en": "Source repo not found or not a directory",
+        "fr": "Dépôt source non trouvé ou n'est pas un dossier"
+      },
+      "target_repo_exists": {
+        "en": "Target repo already exists",
+        "fr": "Le dépôt de destination existe déjà"
+      },
+      "repo_copy_error": {
+        "en": "Could not copy repo: {}",
+        "fr": "Impossible de copier le dépôt : {}"
+      },
+      "branch_exists": {
+        "en": "Branch {} already exists",
+        "fr": "La branche {} existe déjà"
+      },
+      "branch_create_error": {
+        "en": "Could not create branch {}: {}",
+        "fr": "Impossible de créer la branche {} : {}"
+      },
+      "head_set_error": {
+        "en": "Could not set head: {}",
+        "fr": "Impossible de définir HEAD : {}"
+      },
+      "repo_delete_error": {
+        "en": "Could not delete repo: {}",
+        "fr": "Impossible de supprimer le dépôt : {}"
+      },
+      "copied_metadata_load_error": {
+        "en": "Could not load copied metadata as string: {}",
+        "fr": "Impossible de charger les métadonnées copiées en tant que chaîne : {}"
+      },
+      "metadata_template_not_found": {
+        "en": "Metadata template {} not found",
+        "fr": "Modèle de métadonnées {} non trouvé"
+      },
+      "tsv_flavor_not_found": {
+        "en": "Could not find flavor in record for {} in TSV catalog JSON",
+        "fr": "Impossible de trouver le flavor dans l'enregistrement de {} dans le JSON du catalogue TSV"
+      },
+      "tsv_record_not_found": {
+        "en": "Could not find record for {} in TSV catalog JSON",
+        "fr": "Impossible de trouver l'enregistrement de {} dans le JSON du catalogue TSV"
+      },
+      "tsv_template_json_error": {
+        "en": "Could not load TSV template JSON: {}",
+        "fr": "Impossible de charger le JSON du modèle TSV : {}"
+      },
+      "tsv_template_load_error": {
+        "en": "Could not load TSV template {} as string: {}",
+        "fr": "Impossible de charger le modèle TSV {} en tant que chaîne : {}"
+      },
+      "tsv_write_error": {
+        "en": "Could not write TSV to repo: {}",
+        "fr": "Impossible d'écrire le TSV dans le dépôt : {}"
+      },
+      "new_book_copy_error": {
+        "en": "Could not copy new book from template to repo: {}",
+        "fr": "Impossible de copier le nouveau livre du modèle vers le dépôt : {}"
+      },
+      "no_vrs_ingredient": {
+        "en": "No VRS ingredient found in repo and no versification name provided in API call",
+        "fr": "Aucun ingrédient VRS trouvé dans le dépôt et aucun nom de versification fourni dans l'appel d'API"
+      },
+      "no_vrs_template": {
+        "en": "No VRS template for {} found in repo and no versification name provided in API call",
+        "fr": "Aucun modèle VRS pour {} trouvé dans le dépôt et aucun nom de versification fourni dans l'appel d'API"
+      },
+      "vrs_copy_error": {
+        "en": "Could not copy VRS from template to repo: {}",
+        "fr": "Impossible de copier le VRS du modèle vers le dépôt : {}"
+      },
+      "book_exists_in_metadata": {
+        "en": "Book '{}' already exists in metadata",
+        "fr": "Le livre '{}' existe déjà dans les métadonnées"
+      },
+      "ingredients_dir_copy_error": {
+        "en": "Could not copy ingredients directory for repo: {}",
+        "fr": "Impossible de copier le dossier d'ingrédients du dépôt : {}"
+      },
+      "spec_read_error": {
+        "en": "Could not read supplied spec as JSON: {}",
+        "fr": "Impossible de lire la spécification fournie en tant que JSON : {}"
+      },
+      "print_spec_template_load_error": {
+        "en": "Could not load print spec template as string: {}",
+        "fr": "Impossible de charger le modèle de spécification d'impression en tant que chaîne : {}"
+      },
+      "print_spec_write_error": {
+        "en": "Could not write print spec to repo: {}",
+        "fr": "Impossible d'écrire la spécification d'impression dans le dépôt : {}"
+      },
+      "usfm_template_load_error": {
+        "en": "Could not load USFM template as string: {}",
+        "fr": "Impossible de charger le modèle USFM en tant que chaîne : {}"
+      },
+      "usfm_write_error": {
+        "en": "Could not write USFM to repo: {}",
+        "fr": "Impossible d'écrire l'USFM dans le dépôt : {}"
+      },
+      "repo_versification_load_error": {
+        "en": "Could not load repo versification JSON: {}",
+        "fr": "Impossible de charger le JSON de versification du dépôt : {}"
+      },
+      "repo_max_verses_not_found": {
+        "en": "Could not find maxVerses in versification JSON for this repo",
+        "fr": "Impossible de trouver maxVerses dans le JSON de versification de ce dépôt"
+      },
+      "repo_book_max_verses_not_found": {
+        "en": "Could not find maxVerses for {} in versification JSON for this repo",
+        "fr": "Impossible de trouver maxVerses pour {} dans le JSON de versification de ce dépôt"
+      },
+      "versification_object_not_found": {
+        "en": "Could not find versification JSON object for {}",
+        "fr": "Impossible de trouver l'objet JSON de versification pour {}"
+      },
+      "max_verses_not_found": {
+        "en": "Could not find maxVerses in versification JSON for {}",
+        "fr": "Impossible de trouver maxVerses dans le JSON de versification pour {}"
+      },
+      "book_max_verses_not_found": {
+        "en": "Could not find maxVerses for {} in versification JSON for {}",
+        "fr": "Impossible de trouver maxVerses pour {} dans le JSON de versification pour {}"
+      },
+      "plan_read_error": {
+        "en": "Could not read supplied plan as JSON: {}",
+        "fr": "Impossible de lire le plan fourni en tant que JSON : {}"
+      },
+      "plan_not_map": {
+        "en": "Could not treat supplied plan as map",
+        "fr": "Impossible de traiter le plan fourni comme une table"
+      },
+      "plan_template_load_error": {
+        "en": "Could not load translation plan template as string: {}",
+        "fr": "Impossible de charger le modèle de plan de traduction en tant que chaîne : {}"
+      },
+      "plan_template_write_error": {
+        "en": "Could not write translation plan template to repo: {}",
+        "fr": "Impossible d'écrire le modèle de plan de traduction dans le dépôt : {}"
+      },
+      "repo_fetch_error": {
+        "en": "Could not fetch repo: {}",
+        "fr": "Impossible de récupérer (fetch) le dépôt : {}"
+      },
+      "branch_ref_not_found": {
+        "en": "Could not find branch reference {}: {}",
+        "fr": "Impossible de trouver la référence de branche {} : {}"
+      },
+      "remote_not_found": {
+        "en": "Could not find remote {}: {}",
+        "fr": "Impossible de trouver le dépôt distant {} : {}"
+      },
+      "push_error": {
+        "en": "Could not push repo: {}",
+        "fr": "Impossible de pousser (push) le dépôt : {}"
+      },
+      "branch_resolve_error": {
+        "en": "Could not resolve branch: {}",
+        "fr": "Impossible de résoudre la branche : {}"
+      },
+      "checkout_error": {
+        "en": "Checkout failed: {}",
+        "fr": "Échec du checkout : {}"
+      },
+      "status_error": {
+        "en": "Could not get repo status: {}",
+        "fr": "Impossible d'obtenir le statut du dépôt : {}"
+      },
+      "uncommitted_changes": {
+        "en": "Uncommitted changes detected. Commit or stash before switching branches.",
+        "fr": "Modifications non validées détectées. Validez-les (commit) ou mettez-les de côté (stash) avant de changer de branche."
+      },
+      "bare_repo_status": {
+        "en": "Cannot get status of bare repo",
+        "fr": "Impossible d'obtenir le statut d'un dépôt nu (bare)"
       }
     },
     "gitea": {
@@ -50,15 +354,208 @@
       "server_read_error": {
         "en": "Could not read from Gitea server: {}",
         "fr": "Impossible de lire depuis le serveur Gitea : {}"
+      },
+      "proxy_error": {
+        "en": "Error from proxy {}: {}",
+        "fr": "Erreur du proxy {} : {}"
+      },
+      "proxy_record_not_found": {
+        "en": "Could not find record for proxy '{}'",
+        "fr": "Impossible de trouver l'enregistrement du proxy '{}'"
+      },
+      "proxy_logout_error": {
+        "en": "Error on logout from proxy {}: {}",
+        "fr": "Erreur lors de la déconnexion du proxy {} : {}"
       }
     },
     "burrito": {
       "backup_file_write_error": {
         "en": "Could not write backup file: {}",
         "fr": "Impossible d'écrire le fichier de sauvegarde : {}"
+      },
+      "entry_read_error": {
+        "en": "Could not read entry: {}",
+        "fr": "Impossible de lire l'entrée : {}"
+      },
+      "zip_read_error": {
+        "en": "Could not read zip: {}",
+        "fr": "Impossible de lire le zip : {}"
+      },
+      "repo_or_ingredient_dir_not_located": {
+        "en": "Could not locate repo or ingredient directory",
+        "fr": "Impossible de localiser le dépôt ou le dossier d'ingrédients"
+      },
+      "repo_not_located": {
+        "en": "Could not locate repo",
+        "fr": "Impossible de localiser le dépôt"
+      },
+      "write_error": {
+        "en": "Could not write: {}",
+        "fr": "Impossible d'écrire : {}"
+      },
+      "ingredient_copy_error": {
+        "en": "Could not copy ingredient: {}",
+        "fr": "Impossible de copier l'ingrédient : {}"
+      },
+      "src_ingredient_delete_error": {
+        "en": "Could not delete source ingredient: {}",
+        "fr": "Impossible de supprimer l'ingrédient source : {}"
+      },
+      "src_ingredient_not_found": {
+        "en": "Source ingredient not found or not a file",
+        "fr": "Ingrédient source non trouvé ou n'est pas un fichier"
+      },
+      "src_target_must_differ": {
+        "en": "Source and target must be different",
+        "fr": "La source et la destination doivent être différentes"
+      },
+      "no_such_file": {
+        "en": "No such file: {}",
+        "fr": "Fichier inexistant : {}"
+      },
+      "file_delete_error": {
+        "en": "Could not delete file: {}",
+        "fr": "Impossible de supprimer le fichier : {}"
+      },
+      "no_such_dir": {
+        "en": "No such directory: {}",
+        "fr": "Dossier inexistant : {}"
+      },
+      "dir_delete_error": {
+        "en": "Could not delete directory: {}",
+        "fr": "Impossible de supprimer le dossier : {}"
+      },
+      "file_write_error": {
+        "en": "Could not write to {}: {}",
+        "fr": "Impossible d'écrire dans {} : {}"
+      },
+      "payload_not_found": {
+        "en": "Could not find payload in {}",
+        "fr": "Impossible de trouver la charge utile dans {}"
+      },
+      "translation_plan_load_error": {
+        "en": "Could not load translation plan as string: {}",
+        "fr": "Impossible de charger le plan de traduction en tant que chaîne : {}"
+      },
+      "no_backup_file": {
+        "en": "No backup file for {}",
+        "fr": "Aucun fichier de sauvegarde pour {}"
+      },
+      "revert_error": {
+        "en": "Could not revert file: {}",
+        "fr": "Impossible de rétablir le fichier : {}"
+      },
+      "zip_unpack_error": {
+        "en": "Could not unpack zip archive: {}",
+        "fr": "Impossible de décompresser l'archive zip : {}"
+      },
+      "sideloaded_component_error": {
+        "en": "Second repo path component must be '_sideloaded_', not '{}'",
+        "fr": "Le deuxième élément du chemin du dépôt doit être '_sideloaded_' et non '{}'"
+      },
+      "local_component_error": {
+        "en": "First repo path component must be '_local_', not '{}'",
+        "fr": "Le premier élément du chemin du dépôt doit être '_local_' et non '{}'"
+      },
+      "repo_already_exists": {
+        "en": "Repo already exists",
+        "fr": "Le dépôt existe déjà"
+      },
+      "zip_not_burrito": {
+        "en": "Zip does not look like a burrito",
+        "fr": "Le zip ne ressemble pas à un burrito"
+      },
+      "repo_dir_create_error": {
+        "en": "Could not create repo directory: {}",
+        "fr": "Impossible de créer le dossier du dépôt : {}"
+      },
+      "zip_write_error": {
+        "en": "Could not write zip archive: {}",
+        "fr": "Impossible d'écrire l'archive zip : {}"
+      },
+      "ingredient_content_read_error": {
+        "en": "Could not read ingredient content: {}",
+        "fr": "Impossible de lire le contenu de l'ingrédient : {}"
+      },
+      "metadata_read_error": {
+        "en": "Could not read metadata: {}",
+        "fr": "Impossible de lire les métadonnées : {}"
+      },
+      "ingredient_file_read_error": {
+        "en": "Could not read ingredient file {}: {}",
+        "fr": "Impossible de lire le fichier d'ingrédient {} : {}"
+      },
+      "ingredient_dir_read_error": {
+        "en": "Could not read ingredient directory: {}",
+        "fr": "Impossible de lire le dossier d'ingrédients : {}"
+      },
+      "repo_does_not_exist": {
+        "en": "Repo does not already exist",
+        "fr": "Le dépôt n'existe pas encore"
+      },
+      "temp_zip_not_found": {
+        "en": "Temp zip with UUID {} not found",
+        "fr": "Zip temporaire avec l'UUID {} non trouvé"
+      },
+      "unpack_failed": {
+        "en": "Unpack failed: {}",
+        "fr": "Échec de la décompression : {}"
+      },
+      "git_files_clean_error": {
+        "en": "Failed to clean git files: {}",
+        "fr": "Échec du nettoyage des fichiers git : {}"
+      },
+      "repo_clear_error": {
+        "en": "Could not clear repo: {}",
+        "fr": "Impossible de vider le dépôt : {}"
+      },
+      "new_content_copy_error": {
+        "en": "Failed to copy new content: {}",
+        "fr": "Échec de la copie du nouveau contenu : {}"
+      },
+      "metadata_serialize_error": {
+        "en": "Could not serialize metadata: {}",
+        "fr": "Impossible de sérialiser les métadonnées : {}"
       }
     },
-    "i18n": {},
+    "i18n": {
+      "flat_parse_error": {
+        "en": "Could not parse for flat i18n: {}",
+        "fr": "Impossible d'analyser pour l'i18n à plat : {}"
+      },
+      "flat_read_error": {
+        "en": "Could not read for flat i18n: {}",
+        "fr": "Impossible de lire pour l'i18n à plat : {}"
+      },
+      "filter_terms_count": {
+        "en": "Expected 0 - 2 filter terms, not {}",
+        "fr": "0 à 2 termes de filtre attendus, et non {}"
+      },
+      "negotiated_parse_error": {
+        "en": "Could not parse for negotiated i18n: {}",
+        "fr": "Impossible d'analyser pour l'i18n négocié : {}"
+      },
+      "negotiated_read_error": {
+        "en": "Could not read for negotiated i18n: {}",
+        "fr": "Impossible de lire pour l'i18n négocié : {}"
+      },
+      "write_error": {
+        "en": "Could not write i18n: {}",
+        "fr": "Impossible d'écrire l'i18n : {}"
+      },
+      "raw_read_error": {
+        "en": "Could not read raw i18n: {}",
+        "fr": "Impossible de lire l'i18n brut : {}"
+      },
+      "untranslated_parse_error": {
+        "en": "Could not parse for untranslated i18n: {}",
+        "fr": "Impossible d'analyser pour l'i18n non traduit : {}"
+      },
+      "untranslated_read_error": {
+        "en": "Could not read for untranslated i18n: {}",
+        "fr": "Impossible de lire pour l'i18n non traduit : {}"
+      }
+    },
     "temp": {
       "temp_file_read_error": {
         "en": "Could not read temp file: {}",
@@ -70,10 +567,7 @@
       }
     },
     "general": {
-      "ok": {
-        "en": "Ok",
-        "fr": "Ok"
-      },
+      "ok": { "en": "Ok", "fr": "Ok" },
       "bad_repo_or_ingredient_path": {
         "en": "Bad repo or ingredient path",
         "fr": "Mauvais chemin de dépôt ou d'ingrédient"
@@ -121,6 +615,137 @@
       "metadata_write_error": {
         "en": "Could not write metadata to repo: {}",
         "fr": "Impossible d'écrire les métadonnées dans le dépôt : {}"
+      },
+      "metadata_edit_error": {
+        "en": "Could not edit metadata: {}",
+        "fr": "Impossible de modifier les métadonnées : {}"
+      },
+      "resource_not_found": {
+        "en": "Resource at URL {} was not found",
+        "fr": "La ressource à l'URL {} n'a pas été trouvée"
+      },
+      "unknown_serving_error": {
+        "en": "Unknown error while serving {}",
+        "fr": "Erreur inconnue lors du service de {}"
+      }
+    },
+    "video": {
+      "audio_file_not_found": {
+        "en": "Audio file not found: {}",
+        "fr": "Fichier audio non trouvé : {}"
+      },
+      "image_file_not_found": {
+        "en": "Image file not found: {}",
+        "fr": "Fichier image non trouvé : {}"
+      },
+      "video_create_error": {
+        "en": "Failed to create video: {}",
+        "fr": "Échec de création de la vidéo : {}"
+      }
+    },
+    "clients": {
+      "no_client_for_storage_id": {
+        "en": "No client found with this storage ID",
+        "fr": "Aucun client trouvé avec cet identifiant de stockage"
+      },
+      "settings_not_object": {
+        "en": "JSON form does not have a settings key, or the settings value is not an object",
+        "fr": "Le formulaire JSON n'a pas de clé settings, ou la valeur de settings n'est pas un objet"
+      },
+      "settings_written": {
+        "en": "Settings written",
+        "fr": "Paramètres enregistrés"
+      },
+      "metadata_load_error": {
+        "en": "Could not load pankosmia metadata as string for {}: {}",
+        "fr": "Impossible de charger les métadonnées pankosmia en tant que chaîne pour {} : {}"
+      },
+      "metadata_parse_error": {
+        "en": "Could not parse pankosmia metadata as JSON for {}: {}",
+        "fr": "Impossible d'analyser les métadonnées pankosmia en JSON pour {} : {}"
+      }
+    },
+    "app_state": {
+      "lemma_params_missing": {
+        "en": "At least one of target, source and lemma must be provided",
+        "fr": "Au moins un des paramètres target, source et lemma doit être fourni"
+      },
+      "bcv_state_parse_error": {
+        "en": "Could not parse bcv state as JSON object: {}",
+        "fr": "Impossible d'analyser l'état bcv en tant qu'objet JSON : {}"
+      }
+    },
+    "content_utils": {
+      "metadata_template_read_error": {
+        "en": "Could not read content metadata template '{}': {}",
+        "fr": "Impossible de lire le modèle de métadonnées de contenu '{}' : {}"
+      },
+      "template_file_read_error": {
+        "en": "Could not read file {} for content template '{}': {}",
+        "fr": "Impossible de lire le fichier {} du modèle de contenu '{}' : {}"
+      },
+      "filenames_json_error": {
+        "en": "Could not turn filenames array into JSON string: {}",
+        "fr": "Impossible de convertir le tableau de noms de fichiers en chaîne JSON : {}"
+      },
+      "templates_json_error": {
+        "en": "Could not turn templates array into JSON string: {}",
+        "fr": "Impossible de convertir le tableau de modèles en chaîne JSON : {}"
+      },
+      "versifications_json_error": {
+        "en": "Could not turn versifications array into JSON string: {}",
+        "fr": "Impossible de convertir le tableau de versifications en chaîne JSON : {}"
+      },
+      "resource_content_read_error": {
+        "en": "Could not read resource content: {}",
+        "fr": "Impossible de lire le contenu de la ressource : {}"
+      },
+      "bad_resource_path": {
+        "en": "Bad resource path",
+        "fr": "Mauvais chemin de ressource"
+      },
+      "versification_read_error": {
+        "en": "Could not read versification file for '{}': {}",
+        "fr": "Impossible de lire le fichier de versification de '{}' : {}"
+      }
+    },
+    "html": {
+      "bg_not_hex": {
+        "en": "BG is not 6 hex values: {}",
+        "fr": "BG n'est pas composé de 6 valeurs hexadécimales : {}"
+      },
+      "bad_path": { "en": "Bad path: {}", "fr": "Mauvais chemin : {}" }
+    },
+    "llm": {
+      "model_not_found": {
+        "en": "Could not find model '{}'",
+        "fr": "Impossible de trouver le modèle '{}'"
+      },
+      "tokenizer_not_found": {
+        "en": "Could not find tokenizer at '{}'",
+        "fr": "Impossible de trouver le tokeniseur à '{}'"
+      },
+      "model_load_error": {
+        "en": "Could not load model: '{}'",
+        "fr": "Impossible de charger le modèle : '{}'"
+      },
+      "tokenizer_load_error": {
+        "en": "Could not load tokenizer: '{}'",
+        "fr": "Impossible de charger le tokeniseur : '{}'"
+      },
+      "prompt_failed": {
+        "en": "Prompt processing failed: '{}'",
+        "fr": "Échec du traitement de la requête : '{}'"
+      }
+    },
+    "system": {
+      "log_read_error": {
+        "en": "Could not read log file at {}: {}",
+        "fr": "Impossible de lire le fichier journal à {} : {}"
+      },
+      "no_log_file": {
+        "en": "No log file configured",
+        "fr": "Aucun fichier journal configuré"
       }
     }
   },
