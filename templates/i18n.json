@@ -1833,6 +1833,14 @@
         "es": "Guardar",
         "fr": "Enregistrer",
         "id": "Simpan"
+      },
+      "edit_data":{
+        "en":"Edit data",
+        "fr":"Modifier données"
+      },
+      "editing":{
+        "en":"Editing...",
+        "fr":"Modification..."
       }
     }
   },
