@@ -1438,6 +1438,10 @@
         "en": "Download failed",
         "fr": "Échec du téléchargement"
       },
+      "download_installing":{
+        "en":"Installing...",
+        "fr":"Installation..."
+      },
       "need_firefox": {
         "en": "You need to download a render engine to print PDFs. Manage system plugins at any time from the app settings.",
         "fr": "Vous devez télécharger un moteur de rendu pour imprimer des PDFs. Gérez les plugins système à tout moment depuis les paramètres de l'app."
