@@ -1838,13 +1838,62 @@
         "fr": "Enregistrer",
         "id": "Simpan"
       },
-      "edit_data":{
-        "en":"Edit data",
-        "fr":"Modifier données"
+      "edit_data": {
+        "en": "Edit data",
+        "fr": "Modifier données"
       },
-      "editing":{
-        "en":"Editing...",
-        "fr":"Modification..."
+      "editing": {
+        "en": "Editing...",
+        "fr": "Modification..."
+      },
+      "search": {
+        "en": "Search by name or abbreviation",
+        "fr": "Recherche par nom ou par abréviation"
+      },
+      "search_unique": {
+        "en": "Search",
+        "fr": "Recherche"
+      },
+      "collections": {
+        "en": "Collections",
+        "fr": "Collections"
+      },
+      "my_projects": {
+        "fr": "Mes projets",
+        "en": "My projects"
+      },
+      "no_results": {
+        "en": "No results",
+        "fr": "Aucun résultat"
+      },
+      "update": {
+        "en": "Update",
+        "fr": "Mettre à jour"
+      },
+      "check_updates": {
+        "en": "Check updates",
+        "fr": "Vérifier mises à jour"
+      },
+      "failed": {
+        "en": "Failed",
+        "fr": "Echec"
+      },
+      "updated": {
+        "en": "has been updated",
+        "fr": "a été mis à jour",
+        "id": "telah diperbarui"
+      },
+      "updates_found" : {
+        "en" : "%%COUNT%% available updates. Scroll through the list to update.",
+        "fr":  "%%COUNT%% mises à jour disponibles. Parcourez la liste pour mettre à jour."
+      },
+      "no_updates_found":{
+        "en":"No updates available.",
+        "fr":"Aucune mise à jour disponible."
+      },
+      "list_empty":{
+        "en":"Nothing to display yet.",
+        "fr":"Rien à afficher pour le moment."
       }
     }
   },
