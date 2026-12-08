@@ -780,6 +780,11 @@
         "en": "Unknown error while serving {}",
         "fr": "Erreur inconnue lors du service de {}",
         "es": "Error desconocido al servir {}"
+      },
+     "burrito_metadata_shape_error": {
+        "en": "Burrito metadata does not have the expected structure: {}",
+        "fr": "Les métadonnées Burrito n'ont pas la structure attendue : {}",
+        "es": "Los metadatos Burrito no tienen la estructura esperada: {}"
       }
     },
     "video": {
