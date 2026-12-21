@@ -750,7 +750,11 @@
       }
     },
     "general": {
-      "ok": { "en": "Ok", "fr": "Ok", "es": "Correcto" },
+      "ok": {
+        "en": "Ok",
+        "fr": "Ok",
+        "es": "Correcto"
+      },
       "bad_repo_or_ingredient_path": {
         "en": "Bad repo or ingredient path",
         "fr": "Mauvais chemin de dépôt ou d'ingrédient",
@@ -826,7 +830,7 @@
         "fr": "Erreur inconnue lors du service de {}",
         "es": "Error desconocido al servir {}"
       },
-     "burrito_metadata_shape_error": {
+      "burrito_metadata_shape_error": {
         "en": "Burrito metadata does not have the expected structure: {}",
         "fr": "Les métadonnées Burrito n'ont pas la structure attendue : {}",
         "es": "Los metadatos Burrito no tienen la estructura esperada: {}"
@@ -1503,9 +1507,9 @@
         "en": "Download failed",
         "fr": "Échec du téléchargement"
       },
-      "download_installing":{
-        "en":"Installing...",
-        "fr":"Installation..."
+      "download_installing": {
+        "en": "Installing...",
+        "fr": "Installation..."
       },
       "need_firefox": {
         "en": "You need to download a render engine to print PDFs. Manage system plugins at any time from the app settings.",
@@ -1863,7 +1867,6 @@
         "fr": "Détails",
         "id": "Detail"
       },
-
       "abbreviation": {
         "en": "Abbreviation",
         "es": "Abreviatura",
@@ -1882,7 +1885,6 @@
         "fr": "Description",
         "id": "Deskripsi"
       },
-
       "dateUdapted": {
         "en": "Last update",
         "fr": "Dernière mise à jour"
@@ -1948,17 +1950,17 @@
         "fr": "a été mis à jour",
         "id": "telah diperbarui"
       },
-      "updates_found" : {
-        "en" : "%%COUNT%% available updates. Scroll through the list to update.",
-        "fr":  "%%COUNT%% mises à jour disponibles. Parcourez la liste pour mettre à jour."
+      "updates_found": {
+        "en": "%%COUNT%% available updates. Scroll through the list to update.",
+        "fr": "%%COUNT%% mises à jour disponibles. Parcourez la liste pour mettre à jour."
       },
-      "no_updates_found":{
-        "en":"No updates available.",
-        "fr":"Aucune mise à jour disponible."
+      "no_updates_found": {
+        "en": "No updates available.",
+        "fr": "Aucune mise à jour disponible."
       },
-      "list_empty":{
-        "en":"Nothing to display yet.",
-        "fr":"Rien à afficher pour le moment."
+      "list_empty": {
+        "en": "Nothing to display yet.",
+        "fr": "Rien à afficher pour le moment."
       }
     }
   },
