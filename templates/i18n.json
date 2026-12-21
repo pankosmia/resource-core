@@ -155,6 +155,11 @@
         "fr": "Impossible de valider (commit) : {}",
         "es": "No se pudo confirmar (commit): {}"
       },
+      "git_operation_error": {
+        "en": "Git operation failed: {}",
+        "fr": "Échec de l'opération Git : {}",
+        "es": "Falló la operación de Git: {}"
+      },
       "updated_metadata_write_error": {
         "en": "Could not write updated metadata to repo: {}",
         "fr": "Impossible d'écrire les métadonnées mises à jour dans le dépôt : {}",
@@ -189,6 +194,11 @@
         "en": "Could not clone repo: {}",
         "fr": "Impossible de cloner le dépôt : {}",
         "es": "No se pudo clonar el repositorio: {}"
+      },
+      "bad_transport": {
+        "en": "Bad transport '{}': expected https, http or file",
+        "fr": "Transport '{}' incorrect : https, http ou file attendu",
+        "es": "Transporte '{}' incorrecto: se esperaba https, http o file"
       },
       "clone_branch_error": {
         "en": "Could not clone branch {}: {}",
@@ -234,6 +244,21 @@
         "en": "Could not create branch {}: {}",
         "fr": "Impossible de créer la branche {} : {}",
         "es": "No se pudo crear la rama {}: {}"
+      },
+      "branch_not_found": {
+        "en": "Could not find branch {}: {}",
+        "fr": "Impossible de trouver la branche {} : {}",
+        "es": "No se pudo encontrar la rama {}: {}"
+      },
+      "branch_is_current": {
+        "en": "Cannot delete branch {} because it is the current branch",
+        "fr": "Impossible de supprimer la branche {} car c'est la branche courante",
+        "es": "No se puede eliminar la rama {} porque es la rama actual"
+      },
+      "branch_delete_error": {
+        "en": "Could not delete branch {}: {}",
+        "fr": "Impossible de supprimer la branche {} : {}",
+        "es": "No se pudo eliminar la rama {}: {}"
       },
       "head_set_error": {
         "en": "Could not set head: {}",
@@ -405,6 +430,16 @@
         "fr": "Impossible de pousser (push) le dépôt : {}",
         "es": "No se pudo enviar (push) el repositorio: {}"
       },
+      "push_not_fast_forward": {
+        "en": "Pull remote changes before pushing.",
+        "fr": "Récupérez (pull) les modifications distantes avant de pousser (push).",
+        "es": "Obtenga (pull) los cambios remotos antes de enviar (push)."
+      },
+      "push_uncommitted_changes": {
+        "en": "Uncommitted changes detected. Commit your changes before pushing.",
+        "fr": "Modifications non validées détectées. Validez vos modifications (commit) avant de pousser (push).",
+        "es": "Se detectaron cambios sin confirmar. Confirme sus cambios (commit) antes de enviar (push)."
+      },
       "branch_resolve_error": {
         "en": "Could not resolve branch: {}",
         "fr": "Impossible de résoudre la branche : {}",
@@ -436,6 +471,11 @@
         "en": "Could not serve Gitea server response as JSON string: {}",
         "fr": "Impossible de fournir la réponse du serveur Gitea sous forme de chaîne JSON : {}",
         "es": "No se pudo servir la respuesta del servidor Gitea como cadena JSON: {}"
+      },
+      "remote_not_ok": {
+        "en": "Not ok response from remote server",
+        "fr": "Réponse non valide du serveur distant",
+        "es": "Respuesta no válida del servidor remoto"
       },
       "server_read_error": {
         "en": "Could not read from Gitea server: {}",
@@ -643,6 +683,11 @@
         "en": "Could not serialize metadata: {}",
         "fr": "Impossible de sérialiser les métadonnées : {}",
         "es": "No se pudieron serializar los metadatos: {}"
+      },
+      "ingredients_metadata_error": {
+        "en": "Could not generate ingredients metadata: {}",
+        "fr": "Impossible de générer les métadonnées des ingrédients : {}",
+        "es": "No se pudieron generar los metadatos de los ingredientes: {}"
       }
     },
     "i18n": {
@@ -785,6 +830,11 @@
         "en": "Burrito metadata does not have the expected structure: {}",
         "fr": "Les métadonnées Burrito n'ont pas la structure attendue : {}",
         "es": "Los metadatos Burrito no tienen la estructura esperada: {}"
+      },
+      "missing_field": {
+        "en": "Missing required field(s): {}",
+        "fr": "Champ(s) obligatoire(s) manquant(s) : {}",
+        "es": "Falta(n) campo(s) obligatorio(s): {}"
       }
     },
     "video": {
@@ -841,6 +891,16 @@
         "en": "Could not parse bcv state as JSON object: {}",
         "fr": "Impossible d'analyser l'état bcv en tant qu'objet JSON : {}",
         "es": "No se pudo analizar el estado bcv como objeto JSON: {}"
+      },
+      "bcv_invalid_book": {
+        "en": "Book code must be 3 characters, each a digit 1-6 or an upper case letter",
+        "fr": "Le code de livre doit comporter 3 caractères, chacun étant un chiffre 1-6 ou une lettre majuscule",
+        "es": "El código de libro debe tener 3 caracteres, cada uno un dígito 1-6 o una letra mayúscula"
+      },
+      "bcv_invalid_numbers": {
+        "en": "Chapter and verse values must be positive integers",
+        "fr": "Les valeurs de chapitre et de verset doivent être des entiers positifs",
+        "es": "Los valores de capítulo y versículo deben ser enteros positivos"
       }
     },
     "content_utils": {
