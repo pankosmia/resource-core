@@ -4,978 +4,1168 @@
       "ffmpeg_not_found": {
         "en": "FFmpeg library not found",
         "fr": "Bibliothèque FFmpeg non trouvée",
-        "es": "Biblioteca FFmpeg no encontrada"
+        "es": "Biblioteca FFmpeg no encontrada",
+        "id": "Pustaka FFmpeg tidak ditemukan"
       },
       "project_not_found": {
         "en": "Project not found: {} ({})",
         "fr": "Projet non trouvé : {} ({})",
-        "es": "Proyecto no encontrado: {} ({})"
+        "es": "Proyecto no encontrado: {} ({})",
+        "id": "Proyek tidak ditemukan: {} ({})"
       },
       "invalid_project_json": {
         "en": "Invalid project JSON: {}",
         "fr": "JSON de projet invalide : {}",
-        "es": "JSON de proyecto no válido: {}"
+        "es": "JSON de proyecto no válido: {}",
+        "id": "JSON proyek tidak valid: {}"
       },
       "project_no_tracks": {
         "en": "Project has no tracks",
         "fr": "Le projet n'a aucune piste",
-        "es": "El proyecto no tiene pistas"
+        "es": "El proyecto no tiene pistas",
+        "id": "Proyek tidak memiliki trek"
       },
       "main_track_no_id": {
         "en": "Main track has no ID",
         "fr": "La piste principale n'a pas d'identifiant",
-        "es": "La pista principal no tiene identificador"
+        "es": "La pista principal no tiene identificador",
+        "id": "Trek utama tidak memiliki ID"
       },
       "main_track_no_edl": {
         "en": "Main track has no EDL",
         "fr": "La piste principale n'a pas de liste de montage (EDL)",
-        "es": "La pista principal no tiene lista de edición (EDL)"
+        "es": "La pista principal no tiene lista de edición (EDL)",
+        "id": "Trek utama tidak memiliki EDL"
       },
       "nothing_to_compile": {
         "en": "Nothing to compile (no audio segments)",
         "fr": "Rien à compiler (aucun segment audio)",
-        "es": "Nada que compilar (no hay segmentos de audio)"
+        "es": "Nada que compilar (no hay segmentos de audio)",
+        "id": "Tidak ada yang dapat dikompilasi (tidak ada segmen audio)"
       },
       "ffmpeg_spawn_error": {
         "en": "FFmpeg spawn error: {}",
         "fr": "Erreur de lancement de FFmpeg : {}",
-        "es": "Error al iniciar FFmpeg: {}"
+        "es": "Error al iniciar FFmpeg: {}",
+        "id": "Kesalahan saat menjalankan FFmpeg: {}"
       },
       "ffmpeg_iter_error": {
         "en": "FFmpeg iteration error: {}",
         "fr": "Erreur d'itération de FFmpeg : {}",
-        "es": "Error de iteración de FFmpeg: {}"
+        "es": "Error de iteración de FFmpeg: {}",
+        "id": "Kesalahan iterasi FFmpeg: {}"
       },
       "mp3_create_error": {
         "en": "Failed to create mp3: {}",
         "fr": "Échec de création du mp3 : {}",
-        "es": "No se pudo crear el mp3: {}"
+        "es": "No se pudo crear el mp3: {}",
+        "id": "Gagal membuat mp3: {}"
       },
       "audio_content_not_found": {
         "en": "Audio content not found: {} ({})",
         "fr": "Contenu audio non trouvé : {} ({})",
-        "es": "Contenido de audio no encontrado: {} ({})"
+        "es": "Contenido de audio no encontrado: {} ({})",
+        "id": "Konten audio tidak ditemukan: {} ({})"
       },
       "no_paragraph_mp3": {
         "en": "Nothing to compile: no paragraph mp3 found for chapter {} in {}",
         "fr": "Rien à compiler : aucun mp3 de paragraphe trouvé pour le chapitre {} dans {}",
-        "es": "Nada que compilar: no se encontró ningún mp3 de párrafo para el capítulo {} en {}"
+        "es": "Nada que compilar: no se encontró ningún mp3 de párrafo para el capítulo {} en {}",
+        "id": "Tidak ada yang dapat dikompilasi: mp3 paragraf tidak ditemukan untuk pasal {} di {}"
       },
       "concat_list_write_error": {
         "en": "Could not write concat list: {}",
         "fr": "Impossible d'écrire la liste de concaténation : {}",
-        "es": "No se pudo escribir la lista de concatenación: {}"
+        "es": "No se pudo escribir la lista de concatenación: {}",
+        "id": "Tidak dapat menulis daftar concat: {}"
       }
     },
     "settings": {
       "user_settings_write_error": {
         "en": "Could not write out user settings: {}",
         "fr": "Impossible d'écrire les paramètres utilisateur : {}",
-        "es": "No se pudo escribir la configuración de usuario: {}"
+        "es": "No se pudo escribir la configuración de usuario: {}",
+        "id": "Tidak dapat menulis pengaturan pengguna: {}"
       },
       "no_language_code": {
         "en": "No language code found",
         "fr": "Aucun code de langue trouvé",
-        "es": "No se encontró ningún código de idioma"
+        "es": "No se encontró ningún código de idioma",
+        "id": "Kode bahasa tidak ditemukan"
       },
       "bad_language_code": {
         "en": "Bad language code: {}",
         "fr": "Mauvais code de langue : {}",
-        "es": "Código de idioma incorrecto: {}"
+        "es": "Código de idioma incorrecto: {}",
+        "id": "Kode bahasa salah: {}"
       },
       "bad_typography_font_set": {
         "en": "Bad font set name: {}",
         "fr": "Mauvais nom d'ensemble de polices : {}",
-        "es": "Nombre de conjunto de fuentes incorrecto: {}"
+        "es": "Nombre de conjunto de fuentes incorrecto: {}",
+        "id": "Nama kumpulan font salah: {}"
       },
       "bad_typography_size": {
         "en": "Bad typography size: {}",
         "fr": "Mauvaise taille de typographie : {}",
-        "es": "Tamaño de tipografía incorrecto: {}"
+        "es": "Tamaño de tipografía incorrecto: {}",
+        "id": "Ukuran tipografi salah: {}"
       },
       "bad_typography_direction": {
         "en": "Bad typography direction: {}",
         "fr": "Mauvaise direction de typographie : {}",
-        "es": "Dirección de tipografía incorrecta: {}"
+        "es": "Dirección de tipografía incorrecta: {}",
+        "id": "Arah tipografi salah: {}"
       },
       "css_rewrite_error": {
         "en": "Could not rewrite CSS: {}",
         "fr": "Impossible de réécrire le CSS : {}",
-        "es": "No se pudo reescribir el CSS: {}"
+        "es": "No se pudo reescribir el CSS: {}",
+        "id": "Tidak dapat menulis ulang CSS: {}"
       },
       "unknown_typography_font": {
         "en": "Unknown typography font: {}",
         "fr": "Police de typographie inconnue : {}",
-        "es": "Fuente de tipografía desconocida: {}"
+        "es": "Fuente de tipografía desconocida: {}",
+        "id": "Font tipografi tidak dikenal: {}"
       },
       "unknown_typography_feature": {
         "en": "Unknown typography feature '{}' for font '{}'",
         "fr": "Fonctionnalité de typographie '{}' inconnue pour la police '{}'",
-        "es": "Función de tipografía '{}' desconocida para la fuente '{}'"
+        "es": "Función de tipografía '{}' desconocida para la fuente '{}'",
+        "id": "Fitur tipografi '{}' tidak dikenal untuk font '{}'"
       },
       "dev_setting_not_found": {
         "en": "Dev setting '{}' not found",
         "fr": "Paramètre de développement '{}' non trouvé",
-        "es": "Configuración de desarrollo '{}' no encontrada"
+        "es": "Configuración de desarrollo '{}' no encontrada",
+        "id": "Pengaturan dev '{}' tidak ditemukan"
       },
       "dev_settings_not_object": {
         "en": "Dev settings are not a JSON object",
         "fr": "Les paramètres de développement ne sont pas un objet JSON",
-        "es": "La configuración de desarrollo no es un objeto JSON"
+        "es": "La configuración de desarrollo no es un objeto JSON",
+        "id": "Pengaturan dev bukan objek JSON"
       },
       "language_settings_parse_error": {
         "en": "Could not parse language settings as JSON array: {}",
         "fr": "Impossible d'analyser les paramètres de langue en tant que tableau JSON : {}",
-        "es": "No se pudo analizar la configuración de idioma como matriz JSON: {}"
+        "es": "No se pudo analizar la configuración de idioma como matriz JSON: {}",
+        "id": "Tidak dapat mengurai pengaturan bahasa sebagai larik JSON: {}"
       },
       "typography_settings_parse_error": {
         "en": "Could not parse typography settings as JSON object: {}",
         "fr": "Impossible d'analyser les paramètres de typographie en tant qu'objet JSON : {}",
-        "es": "No se pudo analizar la configuración de tipografía como objeto JSON: {}"
+        "es": "No se pudo analizar la configuración de tipografía como objeto JSON: {}",
+        "id": "Tidak dapat mengurai pengaturan tipografi sebagai objek JSON: {}"
       }
     },
     "git": {
       "repo_dir_not_git": {
         "en": "Repo directory '{}' does not exist or does not contain a .git directory",
         "fr": "Le dossier de dépôt '{}' n'existe pas ou ne contient pas de dossier .git",
-        "es": "El directorio del repositorio '{}' no existe o no contiene un directorio .git"
+        "es": "El directorio del repositorio '{}' no existe o no contiene un directorio .git",
+        "id": "Direktori repo '{}' tidak ada atau tidak berisi direktori .git"
       },
       "repo_open_error": {
         "en": "Could not open repo: {}",
         "fr": "Impossible d'ouvrir le dépôt : {}",
-        "es": "No se pudo abrir el repositorio: {}"
+        "es": "No se pudo abrir el repositorio: {}",
+        "id": "Tidak dapat membuka repo: {}"
       },
       "ingredients_dir_create_error": {
         "en": "Could not create ingredients directory for repo: {}",
         "fr": "Impossible de créer le dossier d'ingrédients du dépôt : {}",
-        "es": "No se pudo crear el directorio de ingredientes del repositorio: {}"
+        "es": "No se pudo crear el directorio de ingredientes del repositorio: {}",
+        "id": "Tidak dapat membuat direktori ingredients untuk repo: {}"
       },
       "language_name_not_found": {
         "en": "Unable to find language name: {}: {}",
         "fr": "Impossible de trouver le nom de la langue : {} : {}",
-        "es": "No se pudo encontrar el nombre del idioma: {}: {}"
+        "es": "No se pudo encontrar el nombre del idioma: {}: {}",
+        "id": "Tidak dapat menemukan nama bahasa: {}: {}"
       },
       "new_repo_paths_error": {
         "en": "Could not get new repo paths: {}",
         "fr": "Impossible d'obtenir les chemins du nouveau dépôt : {}",
-        "es": "No se pudieron obtener las rutas del nuevo repositorio: {}"
+        "es": "No se pudieron obtener las rutas del nuevo repositorio: {}",
+        "id": "Tidak dapat mengambil jalur repo baru: {}"
       },
       "metadata_template_load_error": {
         "en": "Could not load metadata template as string: {}",
         "fr": "Impossible de charger le modèle de métadonnées en tant que chaîne : {}",
-        "es": "No se pudo cargar la plantilla de metadatos como cadena: {}"
+        "es": "No se pudo cargar la plantilla de metadatos como cadena: {}",
+        "id": "Tidak dapat memuat templat metadata sebagai string: {}"
       },
       "metadata_template_write_error": {
         "en": "Could not write metadata template to repo: {}",
         "fr": "Impossible d'écrire le modèle de métadonnées dans le dépôt : {}",
-        "es": "No se pudo escribir la plantilla de metadatos en el repositorio: {}"
+        "es": "No se pudo escribir la plantilla de metadatos en el repositorio: {}",
+        "id": "Tidak dapat menulis templat metadata ke repo: {}"
       },
       "commit_error": {
         "en": "Could not commit: {}",
         "fr": "Impossible de valider (commit) : {}",
-        "es": "No se pudo confirmar (commit): {}"
+        "es": "No se pudo confirmar (commit): {}",
+        "id": "Tidak dapat melakukan commit: {}"
       },
       "git_operation_error": {
         "en": "Git operation failed: {}",
         "fr": "Échec de l'opération Git : {}",
-        "es": "Falló la operación de Git: {}"
+        "es": "Falló la operación de Git: {}",
+        "id": "Operasi Git gagal: {}"
       },
       "updated_metadata_write_error": {
         "en": "Could not write updated metadata to repo: {}",
         "fr": "Impossible d'écrire les métadonnées mises à jour dans le dépôt : {}",
-        "es": "No se pudieron escribir los metadatos actualizados en el repositorio: {}"
+        "es": "No se pudieron escribir los metadatos actualizados en el repositorio: {}",
+        "id": "Tidak dapat menulis metadata yang diperbarui ke repo: {}"
       },
       "invalid_remote_name": {
         "en": "Remote name contains invalid characters",
         "fr": "Le nom du dépôt distant contient des caractères invalides",
-        "es": "El nombre del remoto contiene caracteres no válidos"
+        "es": "El nombre del remoto contiene caracteres no válidos",
+        "id": "Nama remote mengandung karakter yang tidak valid"
       },
       "remote_add_error": {
         "en": "Could not add remote to repo: {}",
         "fr": "Impossible d'ajouter le dépôt distant au dépôt : {}",
-        "es": "No se pudo añadir el remoto al repositorio: {}"
+        "es": "No se pudo añadir el remoto al repositorio: {}",
+        "id": "Tidak dapat menambahkan remote ke repo: {}"
       },
       "remote_delete_error": {
         "en": "Could not delete remote from repo: {}",
         "fr": "Impossible de supprimer le dépôt distant du dépôt : {}",
-        "es": "No se pudo eliminar el remoto del repositorio: {}"
+        "es": "No se pudo eliminar el remoto del repositorio: {}",
+        "id": "Tidak dapat menghapus remote dari repo: {}"
       },
       "branches_list_error": {
         "en": "Could not list branches for repo: {}",
         "fr": "Impossible de lister les branches du dépôt : {}",
-        "es": "No se pudieron listar las ramas del repositorio: {}"
+        "es": "No se pudieron listar las ramas del repositorio: {}",
+        "id": "Tidak dapat menampilkan daftar branch untuk repo: {}"
       },
       "remotes_list_error": {
         "en": "Could not list remotes for repo: {}",
         "fr": "Impossible de lister les dépôts distants du dépôt : {}",
-        "es": "No se pudieron listar los remotos del repositorio: {}"
+        "es": "No se pudieron listar los remotos del repositorio: {}",
+        "id": "Tidak dapat menampilkan daftar remote untuk repo: {}"
       },
       "clone_error": {
         "en": "Could not clone repo: {}",
         "fr": "Impossible de cloner le dépôt : {}",
-        "es": "No se pudo clonar el repositorio: {}"
+        "es": "No se pudo clonar el repositorio: {}",
+        "id": "Tidak dapat melakukan clone repo: {}"
       },
       "bad_transport": {
         "en": "Bad transport '{}': expected https, http or file",
         "fr": "Transport '{}' incorrect : https, http ou file attendu",
-        "es": "Transporte '{}' incorrecto: se esperaba https, http o file"
+        "es": "Transporte '{}' incorrecto: se esperaba https, http o file",
+        "id": "Transport '{}' salah: diharapkan https, http atau file"
       },
       "clone_branch_error": {
         "en": "Could not clone branch {}: {}",
         "fr": "Impossible de cloner la branche {} : {}",
-        "es": "No se pudo clonar la rama {}: {}"
+        "es": "No se pudo clonar la rama {}: {}",
+        "id": "Tidak dapat melakukan clone branch {}: {}"
       },
       "gitignore_write_error": {
         "en": "Could not write gitignore to repo: {}",
         "fr": "Impossible d'écrire le gitignore dans le dépôt : {}",
-        "es": "No se pudo escribir el gitignore en el repositorio: {}"
+        "es": "No se pudo escribir el gitignore en el repositorio: {}",
+        "id": "Tidak dapat menulis gitignore ke repo: {}"
       },
       "gitignore_template_load_error": {
         "en": "Could not load gitignore template as string: {}",
         "fr": "Impossible de charger le modèle gitignore en tant que chaîne : {}",
-        "es": "No se pudo cargar la plantilla gitignore como cadena: {}"
+        "es": "No se pudo cargar la plantilla gitignore como cadena: {}",
+        "id": "Tidak dapat memuat templat gitignore sebagai string: {}"
       },
       "src_repo_delete_error": {
         "en": "Could not delete source repo: {}",
         "fr": "Impossible de supprimer le dépôt source : {}",
-        "es": "No se pudo eliminar el repositorio de origen: {}"
+        "es": "No se pudo eliminar el repositorio de origen: {}",
+        "id": "Tidak dapat menghapus repo sumber: {}"
       },
       "src_repo_not_found": {
         "en": "Source repo not found or not a directory",
         "fr": "Dépôt source non trouvé ou n'est pas un dossier",
-        "es": "Repositorio de origen no encontrado o no es un directorio"
+        "es": "Repositorio de origen no encontrado o no es un directorio",
+        "id": "Repo sumber tidak ditemukan atau bukan direktori"
       },
       "target_repo_exists": {
         "en": "Target repo already exists",
         "fr": "Le dépôt de destination existe déjà",
-        "es": "El repositorio de destino ya existe"
+        "es": "El repositorio de destino ya existe",
+        "id": "Repo target sudah ada"
       },
       "repo_copy_error": {
         "en": "Could not copy repo: {}",
         "fr": "Impossible de copier le dépôt : {}",
-        "es": "No se pudo copiar el repositorio: {}"
+        "es": "No se pudo copiar el repositorio: {}",
+        "id": "Tidak dapat menyalin repo: {}"
       },
       "branch_exists": {
         "en": "Branch {} already exists",
         "fr": "La branche {} existe déjà",
-        "es": "La rama {} ya existe"
+        "es": "La rama {} ya existe",
+        "id": "Branch {} sudah ada"
       },
       "branch_create_error": {
         "en": "Could not create branch {}: {}",
         "fr": "Impossible de créer la branche {} : {}",
-        "es": "No se pudo crear la rama {}: {}"
+        "es": "No se pudo crear la rama {}: {}",
+        "id": "Tidak dapat membuat branch {}: {}"
       },
       "branch_not_found": {
         "en": "Could not find branch {}: {}",
         "fr": "Impossible de trouver la branche {} : {}",
-        "es": "No se pudo encontrar la rama {}: {}"
+        "es": "No se pudo encontrar la rama {}: {}",
+        "id": "Tidak dapat menemukan branch {}: {}"
       },
       "branch_is_current": {
         "en": "Cannot delete branch {} because it is the current branch",
         "fr": "Impossible de supprimer la branche {} car c'est la branche courante",
-        "es": "No se puede eliminar la rama {} porque es la rama actual"
+        "es": "No se puede eliminar la rama {} porque es la rama actual",
+        "id": "Tidak dapat menghapus branch {} karena merupakan branch saat ini"
       },
       "branch_delete_error": {
         "en": "Could not delete branch {}: {}",
         "fr": "Impossible de supprimer la branche {} : {}",
-        "es": "No se pudo eliminar la rama {}: {}"
+        "es": "No se pudo eliminar la rama {}: {}",
+        "id": "Tidak dapat menghapus branch {}: {}"
       },
       "head_set_error": {
         "en": "Could not set head: {}",
         "fr": "Impossible de définir HEAD : {}",
-        "es": "No se pudo establecer HEAD: {}"
+        "es": "No se pudo establecer HEAD: {}",
+        "id": "Tidak dapat mengatur head: {}"
       },
       "repo_delete_error": {
         "en": "Could not delete repo: {}",
         "fr": "Impossible de supprimer le dépôt : {}",
-        "es": "No se pudo eliminar el repositorio: {}"
+        "es": "No se pudo eliminar el repositorio: {}",
+        "id": "Tidak dapat menghapus repo: {}"
       },
       "copied_metadata_load_error": {
         "en": "Could not load copied metadata as string: {}",
         "fr": "Impossible de charger les métadonnées copiées en tant que chaîne : {}",
-        "es": "No se pudieron cargar los metadatos copiados como cadena: {}"
+        "es": "No se pudieron cargar los metadatos copiados como cadena: {}",
+        "id": "Tidak dapat memuat metadata yang disalin sebagai string: {}"
       },
       "metadata_template_not_found": {
         "en": "Metadata template {} not found",
         "fr": "Modèle de métadonnées {} non trouvé",
-        "es": "Plantilla de metadatos {} no encontrada"
+        "es": "Plantilla de metadatos {} no encontrada",
+        "id": "Templat metadata {} tidak ditemukan"
       },
       "tsv_flavor_not_found": {
         "en": "Could not find flavor in record for {} in TSV catalog JSON",
         "fr": "Impossible de trouver le flavor dans l'enregistrement de {} dans le JSON du catalogue TSV",
-        "es": "No se pudo encontrar el flavor en el registro de {} en el JSON del catálogo TSV"
+        "es": "No se pudo encontrar el flavor en el registro de {} en el JSON del catálogo TSV",
+        "id": "Tidak dapat menemukan flavor dalam catatan untuk {} di JSON katalog TSV"
       },
       "tsv_record_not_found": {
         "en": "Could not find record for {} in TSV catalog JSON",
         "fr": "Impossible de trouver l'enregistrement de {} dans le JSON du catalogue TSV",
-        "es": "No se pudo encontrar el registro de {} en el JSON del catálogo TSV"
+        "es": "No se pudo encontrar el registro de {} en el JSON del catálogo TSV",
+        "id": "Tidak dapat menemukan catatan untuk {} di JSON katalog TSV"
       },
       "tsv_template_json_error": {
         "en": "Could not load TSV template JSON: {}",
         "fr": "Impossible de charger le JSON du modèle TSV : {}",
-        "es": "No se pudo cargar el JSON de la plantilla TSV: {}"
+        "es": "No se pudo cargar el JSON de la plantilla TSV: {}",
+        "id": "Tidak dapat memuat JSON templat TSV: {}"
       },
       "tsv_template_load_error": {
         "en": "Could not load TSV template {} as string: {}",
         "fr": "Impossible de charger le modèle TSV {} en tant que chaîne : {}",
-        "es": "No se pudo cargar la plantilla TSV {} como cadena: {}"
+        "es": "No se pudo cargar la plantilla TSV {} como cadena: {}",
+        "id": "Tidak dapat memuat templat TSV {} sebagai string: {}"
       },
       "tsv_write_error": {
         "en": "Could not write TSV to repo: {}",
         "fr": "Impossible d'écrire le TSV dans le dépôt : {}",
-        "es": "No se pudo escribir el TSV en el repositorio: {}"
+        "es": "No se pudo escribir el TSV en el repositorio: {}",
+        "id": "Tidak dapat menulis TSV ke repo: {}"
       },
       "new_book_copy_error": {
         "en": "Could not copy new book from template to repo: {}",
         "fr": "Impossible de copier le nouveau livre du modèle vers le dépôt : {}",
-        "es": "No se pudo copiar el nuevo libro de la plantilla al repositorio: {}"
+        "es": "No se pudo copiar el nuevo libro de la plantilla al repositorio: {}",
+        "id": "Tidak dapat menyalin buku baru dari templat ke repo: {}"
       },
       "no_vrs_ingredient": {
         "en": "No VRS ingredient found in repo and no versification name provided in API call",
         "fr": "Aucun ingrédient VRS trouvé dans le dépôt et aucun nom de versification fourni dans l'appel d'API",
-        "es": "No se encontró ningún ingrediente VRS en el repositorio y no se proporcionó ningún nombre de versificación en la llamada a la API"
+        "es": "No se encontró ningún ingrediente VRS en el repositorio y no se proporcionó ningún nombre de versificación en la llamada a la API",
+        "id": "Tidak ada ingredient VRS di repo dan tidak ada nama skema ayat yang diberikan dalam panggilan API"
       },
       "no_vrs_template": {
         "en": "No VRS template for {} found in repo and no versification name provided in API call",
         "fr": "Aucun modèle VRS pour {} trouvé dans le dépôt et aucun nom de versification fourni dans l'appel d'API",
-        "es": "No se encontró ninguna plantilla VRS para {} en el repositorio y no se proporcionó ningún nombre de versificación en la llamada a la API"
+        "es": "No se encontró ninguna plantilla VRS para {} en el repositorio y no se proporcionó ningún nombre de versificación en la llamada a la API",
+        "id": "Tidak ada templat VRS untuk {} di repo dan tidak ada nama skema ayat yang diberikan dalam panggilan API"
       },
       "vrs_copy_error": {
         "en": "Could not copy VRS from template to repo: {}",
         "fr": "Impossible de copier le VRS du modèle vers le dépôt : {}",
-        "es": "No se pudo copiar el VRS de la plantilla al repositorio: {}"
+        "es": "No se pudo copiar el VRS de la plantilla al repositorio: {}",
+        "id": "Tidak dapat menyalin VRS dari templat ke repo: {}"
       },
       "book_exists_in_metadata": {
         "en": "Book '{}' already exists in metadata",
         "fr": "Le livre '{}' existe déjà dans les métadonnées",
-        "es": "El libro '{}' ya existe en los metadatos"
+        "es": "El libro '{}' ya existe en los metadatos",
+        "id": "Buku '{}' sudah ada di metadata"
       },
       "ingredients_dir_copy_error": {
         "en": "Could not copy ingredients directory for repo: {}",
         "fr": "Impossible de copier le dossier d'ingrédients du dépôt : {}",
-        "es": "No se pudo copiar el directorio de ingredientes del repositorio: {}"
+        "es": "No se pudo copiar el directorio de ingredientes del repositorio: {}",
+        "id": "Tidak dapat menyalin direktori ingredients untuk repo: {}"
       },
       "spec_read_error": {
         "en": "Could not read supplied spec as JSON: {}",
         "fr": "Impossible de lire la spécification fournie en tant que JSON : {}",
-        "es": "No se pudo leer la especificación proporcionada como JSON: {}"
+        "es": "No se pudo leer la especificación proporcionada como JSON: {}",
+        "id": "Tidak dapat membaca spesifikasi yang diberikan sebagai JSON: {}"
       },
       "print_spec_template_load_error": {
         "en": "Could not load print spec template as string: {}",
         "fr": "Impossible de charger le modèle de spécification d'impression en tant que chaîne : {}",
-        "es": "No se pudo cargar la plantilla de especificación de impresión como cadena: {}"
+        "es": "No se pudo cargar la plantilla de especificación de impresión como cadena: {}",
+        "id": "Tidak dapat memuat templat spesifikasi cetak sebagai string: {}"
       },
       "print_spec_write_error": {
         "en": "Could not write print spec to repo: {}",
         "fr": "Impossible d'écrire la spécification d'impression dans le dépôt : {}",
-        "es": "No se pudo escribir la especificación de impresión en el repositorio: {}"
+        "es": "No se pudo escribir la especificación de impresión en el repositorio: {}",
+        "id": "Tidak dapat menulis spesifikasi cetak ke repo: {}"
       },
       "usfm_template_load_error": {
         "en": "Could not load USFM template as string: {}",
         "fr": "Impossible de charger le modèle USFM en tant que chaîne : {}",
-        "es": "No se pudo cargar la plantilla USFM como cadena: {}"
+        "es": "No se pudo cargar la plantilla USFM como cadena: {}",
+        "id": "Tidak dapat memuat templat USFM sebagai string: {}"
       },
       "usfm_write_error": {
         "en": "Could not write USFM to repo: {}",
         "fr": "Impossible d'écrire l'USFM dans le dépôt : {}",
-        "es": "No se pudo escribir el USFM en el repositorio: {}"
+        "es": "No se pudo escribir el USFM en el repositorio: {}",
+        "id": "Tidak dapat menulis USFM ke repo: {}"
       },
       "repo_versification_load_error": {
         "en": "Could not load repo versification JSON: {}",
         "fr": "Impossible de charger le JSON de versification du dépôt : {}",
-        "es": "No se pudo cargar el JSON de versificación del repositorio: {}"
+        "es": "No se pudo cargar el JSON de versificación del repositorio: {}",
+        "id": "Tidak dapat memuat JSON skema ayat repo: {}"
       },
       "repo_max_verses_not_found": {
         "en": "Could not find maxVerses in versification JSON for this repo",
         "fr": "Impossible de trouver maxVerses dans le JSON de versification de ce dépôt",
-        "es": "No se pudo encontrar maxVerses en el JSON de versificación de este repositorio"
+        "es": "No se pudo encontrar maxVerses en el JSON de versificación de este repositorio",
+        "id": "Tidak dapat menemukan maxVerses di JSON skema ayat untuk repo ini"
       },
       "repo_book_max_verses_not_found": {
         "en": "Could not find maxVerses for {} in versification JSON for this repo",
         "fr": "Impossible de trouver maxVerses pour {} dans le JSON de versification de ce dépôt",
-        "es": "No se pudo encontrar maxVerses para {} en el JSON de versificación de este repositorio"
+        "es": "No se pudo encontrar maxVerses para {} en el JSON de versificación de este repositorio",
+        "id": "Tidak dapat menemukan maxVerses untuk {} di JSON skema ayat untuk repo ini"
       },
       "versification_object_not_found": {
         "en": "Could not find versification JSON object for {}",
         "fr": "Impossible de trouver l'objet JSON de versification pour {}",
-        "es": "No se pudo encontrar el objeto JSON de versificación para {}"
+        "es": "No se pudo encontrar el objeto JSON de versificación para {}",
+        "id": "Tidak dapat menemukan objek JSON skema ayat untuk {}"
       },
       "max_verses_not_found": {
         "en": "Could not find maxVerses in versification JSON for {}",
         "fr": "Impossible de trouver maxVerses dans le JSON de versification pour {}",
-        "es": "No se pudo encontrar maxVerses en el JSON de versificación para {}"
+        "es": "No se pudo encontrar maxVerses en el JSON de versificación para {}",
+        "id": "Tidak dapat menemukan maxVerses di JSON skema ayat untuk {}"
       },
       "book_max_verses_not_found": {
         "en": "Could not find maxVerses for {} in versification JSON for {}",
         "fr": "Impossible de trouver maxVerses pour {} dans le JSON de versification pour {}",
-        "es": "No se pudo encontrar maxVerses para {} en el JSON de versificación para {}"
+        "es": "No se pudo encontrar maxVerses para {} en el JSON de versificación para {}",
+        "id": "Tidak dapat menemukan maxVerses untuk {} di JSON skema ayat untuk {}"
       },
       "plan_read_error": {
         "en": "Could not read supplied plan as JSON: {}",
         "fr": "Impossible de lire le plan fourni en tant que JSON : {}",
-        "es": "No se pudo leer el plan proporcionado como JSON: {}"
+        "es": "No se pudo leer el plan proporcionado como JSON: {}",
+        "id": "Tidak dapat membaca rencana yang diberikan sebagai JSON: {}"
       },
       "plan_not_map": {
         "en": "Could not treat supplied plan as map",
         "fr": "Impossible de traiter le plan fourni comme une table",
-        "es": "No se pudo tratar el plan proporcionado como un mapa"
+        "es": "No se pudo tratar el plan proporcionado como un mapa",
+        "id": "Tidak dapat memperlakukan rencana yang diberikan sebagai map"
       },
       "plan_template_load_error": {
         "en": "Could not load translation plan template as string: {}",
         "fr": "Impossible de charger le modèle de plan de traduction en tant que chaîne : {}",
-        "es": "No se pudo cargar la plantilla del plan de traducción como cadena: {}"
+        "es": "No se pudo cargar la plantilla del plan de traducción como cadena: {}",
+        "id": "Tidak dapat memuat templat rencana terjemahan sebagai string: {}"
       },
       "plan_template_write_error": {
         "en": "Could not write translation plan template to repo: {}",
         "fr": "Impossible d'écrire le modèle de plan de traduction dans le dépôt : {}",
-        "es": "No se pudo escribir la plantilla del plan de traducción en el repositorio: {}"
+        "es": "No se pudo escribir la plantilla del plan de traducción en el repositorio: {}",
+        "id": "Tidak dapat menulis templat rencana terjemahan ke repo: {}"
       },
       "repo_fetch_error": {
         "en": "Could not fetch repo: {}",
         "fr": "Impossible de récupérer (fetch) le dépôt : {}",
-        "es": "No se pudo obtener (fetch) el repositorio: {}"
+        "es": "No se pudo obtener (fetch) el repositorio: {}",
+        "id": "Tidak dapat melakukan fetch repo: {}"
       },
       "branch_ref_not_found": {
         "en": "Could not find branch reference {}: {}",
         "fr": "Impossible de trouver la référence de branche {} : {}",
-        "es": "No se pudo encontrar la referencia de rama {}: {}"
+        "es": "No se pudo encontrar la referencia de rama {}: {}",
+        "id": "Tidak dapat menemukan referensi branch {}: {}"
       },
       "remote_not_found": {
         "en": "Could not find remote {}: {}",
         "fr": "Impossible de trouver le dépôt distant {} : {}",
-        "es": "No se pudo encontrar el remoto {}: {}"
+        "es": "No se pudo encontrar el remoto {}: {}",
+        "id": "Tidak dapat menemukan remote {}: {}"
       },
       "push_error": {
         "en": "Could not push repo: {}",
         "fr": "Impossible de pousser (push) le dépôt : {}",
-        "es": "No se pudo enviar (push) el repositorio: {}"
+        "es": "No se pudo enviar (push) el repositorio: {}",
+        "id": "Tidak dapat melakukan push repo: {}"
       },
       "push_not_fast_forward": {
         "en": "Pull remote changes before pushing.",
         "fr": "Récupérez (pull) les modifications distantes avant de pousser (push).",
-        "es": "Obtenga (pull) los cambios remotos antes de enviar (push)."
+        "es": "Obtenga (pull) los cambios remotos antes de enviar (push).",
+        "id": "Lakukan pull perubahan remote sebelum melakukan push."
       },
       "push_uncommitted_changes": {
         "en": "Uncommitted changes detected. Commit your changes before pushing.",
         "fr": "Modifications non validées détectées. Validez vos modifications (commit) avant de pousser (push).",
-        "es": "Se detectaron cambios sin confirmar. Confirme sus cambios (commit) antes de enviar (push)."
+        "es": "Se detectaron cambios sin confirmar. Confirme sus cambios (commit) antes de enviar (push).",
+        "id": "Terdeteksi perubahan yang belum di-commit. Commit perubahan Anda sebelum melakukan push."
       },
       "branch_resolve_error": {
         "en": "Could not resolve branch: {}",
         "fr": "Impossible de résoudre la branche : {}",
-        "es": "No se pudo resolver la rama: {}"
+        "es": "No se pudo resolver la rama: {}",
+        "id": "Tidak dapat menentukan branch: {}"
       },
       "checkout_error": {
         "en": "Checkout failed: {}",
         "fr": "Échec du checkout : {}",
-        "es": "Falló el checkout: {}"
+        "es": "Falló el checkout: {}",
+        "id": "Checkout gagal: {}"
       },
       "status_error": {
         "en": "Could not get repo status: {}",
         "fr": "Impossible d'obtenir le statut du dépôt : {}",
-        "es": "No se pudo obtener el estado del repositorio: {}"
+        "es": "No se pudo obtener el estado del repositorio: {}",
+        "id": "Tidak dapat mengambil status repo: {}"
       },
       "uncommitted_changes": {
         "en": "Uncommitted changes detected. Commit or stash before switching branches.",
         "fr": "Modifications non validées détectées. Validez-les (commit) ou mettez-les de côté (stash) avant de changer de branche.",
-        "es": "Se detectaron cambios sin confirmar. Confírmelos (commit) o guárdelos temporalmente (stash) antes de cambiar de rama."
+        "es": "Se detectaron cambios sin confirmar. Confírmelos (commit) o guárdelos temporalmente (stash) antes de cambiar de rama.",
+        "id": "Terdeteksi perubahan yang belum di-commit. Lakukan commit atau stash sebelum berpindah branch."
       },
       "bare_repo_status": {
         "en": "Cannot get status of bare repo",
         "fr": "Impossible d'obtenir le statut d'un dépôt nu (bare)",
-        "es": "No se puede obtener el estado de un repositorio desnudo (bare)"
+        "es": "No se puede obtener el estado de un repositorio desnudo (bare)",
+        "id": "Tidak dapat mengambil status repo bare"
       }
     },
     "gitea": {
       "response_not_json": {
         "en": "Could not serve Gitea server response as JSON string: {}",
         "fr": "Impossible de fournir la réponse du serveur Gitea sous forme de chaîne JSON : {}",
-        "es": "No se pudo servir la respuesta del servidor Gitea como cadena JSON: {}"
+        "es": "No se pudo servir la respuesta del servidor Gitea como cadena JSON: {}",
+        "id": "Tidak dapat menyajikan respons server Gitea sebagai string JSON: {}"
       },
       "remote_not_ok": {
         "en": "Not ok response from remote server",
         "fr": "Réponse non valide du serveur distant",
-        "es": "Respuesta no válida del servidor remoto"
+        "es": "Respuesta no válida del servidor remoto",
+        "id": "Respons tidak ok dari server jarak jauh"
       },
       "server_read_error": {
         "en": "Could not read from Gitea server: {}",
         "fr": "Impossible de lire depuis le serveur Gitea : {}",
-        "es": "No se pudo leer del servidor Gitea: {}"
+        "es": "No se pudo leer del servidor Gitea: {}",
+        "id": "Tidak dapat membaca dari server Gitea: {}"
       }
     },
     "burrito": {
       "backup_file_write_error": {
         "en": "Could not write backup file: {}",
         "fr": "Impossible d'écrire le fichier de sauvegarde : {}",
-        "es": "No se pudo escribir el archivo de copia de seguridad: {}"
+        "es": "No se pudo escribir el archivo de copia de seguridad: {}",
+        "id": "Tidak dapat menulis berkas cadangan: {}"
       },
       "entry_read_error": {
         "en": "Could not read entry: {}",
         "fr": "Impossible de lire l'entrée : {}",
-        "es": "No se pudo leer la entrada: {}"
+        "es": "No se pudo leer la entrada: {}",
+        "id": "Tidak dapat membaca entri: {}"
       },
       "zip_read_error": {
         "en": "Could not read zip: {}",
         "fr": "Impossible de lire le zip : {}",
-        "es": "No se pudo leer el zip: {}"
+        "es": "No se pudo leer el zip: {}",
+        "id": "Tidak dapat membaca zip: {}"
       },
       "repo_or_ingredient_dir_not_located": {
         "en": "Could not locate repo or ingredient directory",
         "fr": "Impossible de localiser le dépôt ou le dossier d'ingrédients",
-        "es": "No se pudo localizar el directorio del repositorio o del ingrediente"
+        "es": "No se pudo localizar el directorio del repositorio o del ingrediente",
+        "id": "Tidak dapat menemukan direktori repo atau ingredient"
       },
       "repo_not_located": {
         "en": "Could not locate repo",
         "fr": "Impossible de localiser le dépôt",
-        "es": "No se pudo localizar el repositorio"
+        "es": "No se pudo localizar el repositorio",
+        "id": "Tidak dapat menemukan repo"
       },
       "write_error": {
         "en": "Could not write: {}",
         "fr": "Impossible d'écrire : {}",
-        "es": "No se pudo escribir: {}"
+        "es": "No se pudo escribir: {}",
+        "id": "Tidak dapat menulis: {}"
       },
       "ingredient_copy_error": {
         "en": "Could not copy ingredient: {}",
         "fr": "Impossible de copier l'ingrédient : {}",
-        "es": "No se pudo copiar el ingrediente: {}"
+        "es": "No se pudo copiar el ingrediente: {}",
+        "id": "Tidak dapat menyalin ingredient: {}"
       },
       "src_ingredient_delete_error": {
         "en": "Could not delete source ingredient: {}",
         "fr": "Impossible de supprimer l'ingrédient source : {}",
-        "es": "No se pudo eliminar el ingrediente de origen: {}"
+        "es": "No se pudo eliminar el ingrediente de origen: {}",
+        "id": "Tidak dapat menghapus ingredient sumber: {}"
       },
       "src_ingredient_not_found": {
         "en": "Source ingredient not found or not a file",
         "fr": "Ingrédient source non trouvé ou n'est pas un fichier",
-        "es": "Ingrediente de origen no encontrado o no es un archivo"
+        "es": "Ingrediente de origen no encontrado o no es un archivo",
+        "id": "Ingredient sumber tidak ditemukan atau bukan berkas"
       },
       "src_target_must_differ": {
         "en": "Source and target must be different",
         "fr": "La source et la destination doivent être différentes",
-        "es": "El origen y el destino deben ser diferentes"
+        "es": "El origen y el destino deben ser diferentes",
+        "id": "Sumber dan target harus berbeda"
       },
       "no_such_file": {
         "en": "No such file: {}",
         "fr": "Fichier inexistant : {}",
-        "es": "No existe el archivo: {}"
+        "es": "No existe el archivo: {}",
+        "id": "Berkas tidak ditemukan: {}"
       },
       "file_delete_error": {
         "en": "Could not delete file: {}",
         "fr": "Impossible de supprimer le fichier : {}",
-        "es": "No se pudo eliminar el archivo: {}"
+        "es": "No se pudo eliminar el archivo: {}",
+        "id": "Tidak dapat menghapus berkas: {}"
       },
       "no_such_dir": {
         "en": "No such directory: {}",
         "fr": "Dossier inexistant : {}",
-        "es": "No existe el directorio: {}"
+        "es": "No existe el directorio: {}",
+        "id": "Direktori tidak ditemukan: {}"
       },
       "dir_delete_error": {
         "en": "Could not delete directory: {}",
         "fr": "Impossible de supprimer le dossier : {}",
-        "es": "No se pudo eliminar el directorio: {}"
+        "es": "No se pudo eliminar el directorio: {}",
+        "id": "Tidak dapat menghapus direktori: {}"
       },
       "file_write_error": {
         "en": "Could not write to {}: {}",
         "fr": "Impossible d'écrire dans {} : {}",
-        "es": "No se pudo escribir en {}: {}"
+        "es": "No se pudo escribir en {}: {}",
+        "id": "Tidak dapat menulis ke {}: {}"
       },
       "payload_not_found": {
         "en": "Could not find payload in {}",
         "fr": "Impossible de trouver la charge utile dans {}",
-        "es": "No se pudo encontrar la carga útil en {}"
+        "es": "No se pudo encontrar la carga útil en {}",
+        "id": "Tidak dapat menemukan payload di {}"
       },
       "translation_plan_load_error": {
         "en": "Could not load translation plan as string: {}",
         "fr": "Impossible de charger le plan de traduction en tant que chaîne : {}",
-        "es": "No se pudo cargar el plan de traducción como cadena: {}"
+        "es": "No se pudo cargar el plan de traducción como cadena: {}",
+        "id": "Tidak dapat memuat rencana terjemahan sebagai string: {}"
       },
       "no_backup_file": {
         "en": "No backup file for {}",
         "fr": "Aucun fichier de sauvegarde pour {}",
-        "es": "No hay archivo de copia de seguridad para {}"
+        "es": "No hay archivo de copia de seguridad para {}",
+        "id": "Tidak ada berkas cadangan untuk {}"
       },
       "revert_error": {
         "en": "Could not revert file: {}",
         "fr": "Impossible de rétablir le fichier : {}",
-        "es": "No se pudo revertir el archivo: {}"
+        "es": "No se pudo revertir el archivo: {}",
+        "id": "Tidak dapat mengembalikan berkas: {}"
       },
       "zip_unpack_error": {
         "en": "Could not unpack zip archive: {}",
         "fr": "Impossible de décompresser l'archive zip : {}",
-        "es": "No se pudo descomprimir el archivo zip: {}"
+        "es": "No se pudo descomprimir el archivo zip: {}",
+        "id": "Tidak dapat mengekstrak arsip zip: {}"
       },
       "sideloaded_component_error": {
         "en": "Second repo path component must be '_sideloaded_', not '{}'",
         "fr": "Le deuxième élément du chemin du dépôt doit être '_sideloaded_' et non '{}'",
-        "es": "El segundo componente de la ruta del repositorio debe ser '_sideloaded_', no '{}'"
+        "es": "El segundo componente de la ruta del repositorio debe ser '_sideloaded_', no '{}'",
+        "id": "Komponen kedua jalur repo harus '_sideloaded_', bukan '{}'"
       },
       "local_component_error": {
         "en": "First repo path component must be '_local_', not '{}'",
         "fr": "Le premier élément du chemin du dépôt doit être '_local_' et non '{}'",
-        "es": "El primer componente de la ruta del repositorio debe ser '_local_', no '{}'"
+        "es": "El primer componente de la ruta del repositorio debe ser '_local_', no '{}'",
+        "id": "Komponen pertama jalur repo harus '_local_', bukan '{}'"
       },
       "repo_already_exists": {
         "en": "Repo already exists",
         "fr": "Le dépôt existe déjà",
-        "es": "El repositorio ya existe"
+        "es": "El repositorio ya existe",
+        "id": "Repo sudah ada"
       },
       "zip_not_burrito": {
         "en": "Zip does not look like a burrito",
         "fr": "Le zip ne ressemble pas à un burrito",
-        "es": "El zip no parece un burrito"
+        "es": "El zip no parece un burrito",
+        "id": "Zip tidak terlihat seperti burrito"
       },
       "repo_dir_create_error": {
         "en": "Could not create repo directory: {}",
         "fr": "Impossible de créer le dossier du dépôt : {}",
-        "es": "No se pudo crear el directorio del repositorio: {}"
+        "es": "No se pudo crear el directorio del repositorio: {}",
+        "id": "Tidak dapat membuat direktori repo: {}"
       },
       "zip_write_error": {
         "en": "Could not write zip archive: {}",
         "fr": "Impossible d'écrire l'archive zip : {}",
-        "es": "No se pudo escribir el archivo zip: {}"
+        "es": "No se pudo escribir el archivo zip: {}",
+        "id": "Tidak dapat menulis arsip zip: {}"
       },
       "ingredient_content_read_error": {
         "en": "Could not read ingredient content: {}",
         "fr": "Impossible de lire le contenu de l'ingrédient : {}",
-        "es": "No se pudo leer el contenido del ingrediente: {}"
+        "es": "No se pudo leer el contenido del ingrediente: {}",
+        "id": "Tidak dapat membaca konten ingredient: {}"
       },
       "metadata_read_error": {
         "en": "Could not read metadata: {}",
         "fr": "Impossible de lire les métadonnées : {}",
-        "es": "No se pudieron leer los metadatos: {}"
+        "es": "No se pudieron leer los metadatos: {}",
+        "id": "Tidak dapat membaca metadata: {}"
       },
       "ingredient_file_read_error": {
         "en": "Could not read ingredient file {}: {}",
         "fr": "Impossible de lire le fichier d'ingrédient {} : {}",
-        "es": "No se pudo leer el archivo de ingrediente {}: {}"
+        "es": "No se pudo leer el archivo de ingrediente {}: {}",
+        "id": "Tidak dapat membaca berkas ingredient {}: {}"
       },
       "ingredient_dir_read_error": {
         "en": "Could not read ingredient directory: {}",
         "fr": "Impossible de lire le dossier d'ingrédients : {}",
-        "es": "No se pudo leer el directorio de ingredientes: {}"
+        "es": "No se pudo leer el directorio de ingredientes: {}",
+        "id": "Tidak dapat membaca direktori ingredient: {}"
       },
       "repo_does_not_exist": {
         "en": "Repo does not already exist",
         "fr": "Le dépôt n'existe pas encore",
-        "es": "El repositorio no existe todavía"
+        "es": "El repositorio no existe todavía",
+        "id": "Repo belum ada"
       },
       "temp_zip_not_found": {
         "en": "Temp zip with UUID {} not found",
         "fr": "Zip temporaire avec l'UUID {} non trouvé",
-        "es": "Zip temporal con UUID {} no encontrado"
+        "es": "Zip temporal con UUID {} no encontrado",
+        "id": "Zip sementara dengan UUID {} tidak ditemukan"
       },
       "unpack_failed": {
         "en": "Unpack failed: {}",
         "fr": "Échec de la décompression : {}",
-        "es": "Falló la descompresión: {}"
+        "es": "Falló la descompresión: {}",
+        "id": "Ekstraksi gagal: {}"
       },
       "git_files_clean_error": {
         "en": "Failed to clean git files: {}",
         "fr": "Échec du nettoyage des fichiers git : {}",
-        "es": "No se pudieron limpiar los archivos de git: {}"
+        "es": "No se pudieron limpiar los archivos de git: {}",
+        "id": "Gagal membersihkan berkas git: {}"
       },
       "repo_clear_error": {
         "en": "Could not clear repo: {}",
         "fr": "Impossible de vider le dépôt : {}",
-        "es": "No se pudo vaciar el repositorio: {}"
+        "es": "No se pudo vaciar el repositorio: {}",
+        "id": "Tidak dapat mengosongkan repo: {}"
       },
       "new_content_copy_error": {
         "en": "Failed to copy new content: {}",
         "fr": "Échec de la copie du nouveau contenu : {}",
-        "es": "No se pudo copiar el contenido nuevo: {}"
+        "es": "No se pudo copiar el contenido nuevo: {}",
+        "id": "Gagal menyalin konten baru: {}"
       },
       "metadata_serialize_error": {
         "en": "Could not serialize metadata: {}",
         "fr": "Impossible de sérialiser les métadonnées : {}",
-        "es": "No se pudieron serializar los metadatos: {}"
+        "es": "No se pudieron serializar los metadatos: {}",
+        "id": "Tidak dapat menserialisasi metadata: {}"
       },
       "ingredients_metadata_error": {
         "en": "Could not generate ingredients metadata: {}",
         "fr": "Impossible de générer les métadonnées des ingrédients : {}",
-        "es": "No se pudieron generar los metadatos de los ingredientes: {}"
+        "es": "No se pudieron generar los metadatos de los ingredientes: {}",
+        "id": "Tidak dapat membuat metadata ingredients: {}"
       }
     },
     "i18n": {
       "flat_parse_error": {
         "en": "Could not parse for flat i18n: {}",
         "fr": "Impossible d'analyser pour l'i18n à plat : {}",
-        "es": "No se pudo analizar para i18n plano: {}"
+        "es": "No se pudo analizar para i18n plano: {}",
+        "id": "Tidak dapat mengurai untuk i18n flat: {}"
       },
       "flat_read_error": {
         "en": "Could not read for flat i18n: {}",
         "fr": "Impossible de lire pour l'i18n à plat : {}",
-        "es": "No se pudo leer para i18n plano: {}"
+        "es": "No se pudo leer para i18n plano: {}",
+        "id": "Tidak dapat membaca untuk i18n flat: {}"
       },
       "filter_terms_count": {
         "en": "Expected 0 - 2 filter terms, not {}",
         "fr": "0 à 2 termes de filtre attendus, et non {}",
-        "es": "Se esperaban de 0 a 2 términos de filtro, no {}"
+        "es": "Se esperaban de 0 a 2 términos de filtro, no {}",
+        "id": "Diharapkan 0 - 2 istilah filter, bukan {}"
       },
       "negotiated_parse_error": {
         "en": "Could not parse for negotiated i18n: {}",
         "fr": "Impossible d'analyser pour l'i18n négocié : {}",
-        "es": "No se pudo analizar para i18n negociado: {}"
+        "es": "No se pudo analizar para i18n negociado: {}",
+        "id": "Tidak dapat mengurai untuk i18n negotiated: {}"
       },
       "negotiated_read_error": {
         "en": "Could not read for negotiated i18n: {}",
         "fr": "Impossible de lire pour l'i18n négocié : {}",
-        "es": "No se pudo leer para i18n negociado: {}"
+        "es": "No se pudo leer para i18n negociado: {}",
+        "id": "Tidak dapat membaca untuk i18n negotiated: {}"
       },
       "write_error": {
         "en": "Could not write i18n: {}",
         "fr": "Impossible d'écrire l'i18n : {}",
-        "es": "No se pudo escribir i18n: {}"
+        "es": "No se pudo escribir i18n: {}",
+        "id": "Tidak dapat menulis i18n: {}"
       },
       "raw_read_error": {
         "en": "Could not read raw i18n: {}",
         "fr": "Impossible de lire l'i18n brut : {}",
-        "es": "No se pudo leer i18n sin procesar: {}"
+        "es": "No se pudo leer i18n sin procesar: {}",
+        "id": "Tidak dapat membaca i18n mentah: {}"
       },
       "untranslated_parse_error": {
         "en": "Could not parse for untranslated i18n: {}",
         "fr": "Impossible d'analyser pour l'i18n non traduit : {}",
-        "es": "No se pudo analizar para i18n sin traducir: {}"
+        "es": "No se pudo analizar para i18n sin traducir: {}",
+        "id": "Tidak dapat mengurai untuk i18n untranslated: {}"
       },
       "untranslated_read_error": {
         "en": "Could not read for untranslated i18n: {}",
         "fr": "Impossible de lire pour l'i18n non traduit : {}",
-        "es": "No se pudo leer para i18n sin traducir: {}"
+        "es": "No se pudo leer para i18n sin traducir: {}",
+        "id": "Tidak dapat membaca untuk i18n untranslated: {}"
       }
     },
     "temp": {
       "temp_file_read_error": {
         "en": "Could not read temp file: {}",
         "fr": "Impossible de lire le fichier temporaire : {}",
-        "es": "No se pudo leer el archivo temporal: {}"
+        "es": "No se pudo leer el archivo temporal: {}",
+        "id": "Tidak dapat membaca berkas sementara: {}"
       },
       "temp_file_write_error": {
         "en": "Could not write temp file: {}",
         "fr": "Impossible d'écrire le fichier temporaire : {}",
-        "es": "No se pudo escribir el archivo temporal: {}"
+        "es": "No se pudo escribir el archivo temporal: {}",
+        "id": "Tidak dapat menulis berkas sementara: {}"
       }
     },
     "general": {
       "ok": {
         "en": "Ok",
         "fr": "Ok",
-        "es": "Correcto"
+        "es": "Correcto",
+        "id": "Ok"
       },
       "bad_repo_or_ingredient_path": {
         "en": "Bad repo or ingredient path",
         "fr": "Mauvais chemin de dépôt ou d'ingrédient",
-        "es": "Ruta de repositorio o de ingrediente incorrecta"
+        "es": "Ruta de repositorio o de ingrediente incorrecta",
+        "id": "Jalur repo atau ingredient salah"
       },
       "offline_mode": {
         "en": "Currently in offline mode (Internet access disabled)",
         "fr": "Actuellement en mode hors ligne (accès Internet coupé)",
-        "es": "Actualmente en modo sin conexión (acceso a Internet deshabilitado)"
+        "es": "Actualmente en modo sin conexión (acceso a Internet deshabilitado)",
+        "id": "Saat ini dalam mode luring (akses Internet dinonaktifkan)"
       },
       "app_state_write_error": {
         "en": "Could not write app state: '{}'",
         "fr": "Impossible d'écrire l'état de l'application : '{}'",
-        "es": "No se pudo escribir el estado de la aplicación: '{}'"
+        "es": "No se pudo escribir el estado de la aplicación: '{}'",
+        "id": "Tidak dapat menulis status aplikasi: '{}'"
       },
       "repo_not_found": {
         "en": "Repo not found: {}",
         "fr": "Dépôt non trouvé : {}",
-        "es": "Repositorio no encontrado: {}"
+        "es": "Repositorio no encontrado: {}",
+        "id": "Repo tidak ditemukan: {}"
       },
       "directory_read_error": {
         "en": "Could not read directory {} : {}",
         "fr": "Impossible de lire le dossier {} : {}",
-        "es": "No se pudo leer el directorio {} : {}"
+        "es": "No se pudo leer el directorio {} : {}",
+        "id": "Tidak dapat membaca direktori {} : {}"
       },
       "target_parent_dirs_create_error": {
         "en": "Could not create target parent directories: {}",
         "fr": "Impossible de créer les dossiers parents de destination : {}",
-        "es": "No se pudieron crear los directorios padre de destino: {}"
+        "es": "No se pudieron crear los directorios padre de destino: {}",
+        "id": "Tidak dapat membuat direktori induk target: {}"
       },
       "content_dirs_create_error": {
         "en": "Could not create local content directories: {}",
         "fr": "Impossible de créer les dossiers de contenu local : {}",
-        "es": "No se pudieron crear los directorios de contenido local: {}"
+        "es": "No se pudieron crear los directorios de contenido local: {}",
+        "id": "Tidak dapat membuat direktori konten lokal: {}"
       },
       "metadata_parse_error": {
         "en": "Could not parse metadata: {}",
         "fr": "Impossible d'analyser les métadonnées : {}",
-        "es": "No se pudieron analizar los metadatos: {}"
+        "es": "No se pudieron analizar los metadatos: {}",
+        "id": "Tidak dapat mengurai metadata: {}"
       },
       "metadata_load_error": {
         "en": "Could not load metadata as string: {}",
         "fr": "Impossible de charger les métadonnées en tant que chaîne : {}",
-        "es": "No se pudieron cargar los metadatos como cadena: {}"
+        "es": "No se pudieron cargar los metadatos como cadena: {}",
+        "id": "Tidak dapat memuat metadata sebagai string: {}"
       },
       "metadata_to_json_error": {
         "en": "Could not make metadata as JSON: {}",
         "fr": "Impossible de convertir les métadonnées en JSON : {}",
-        "es": "No se pudieron convertir los metadatos a JSON: {}"
+        "es": "No se pudieron convertir los metadatos a JSON: {}",
+        "id": "Tidak dapat membuat metadata sebagai JSON: {}"
       },
       "metadata_write_error": {
         "en": "Could not write metadata to repo: {}",
         "fr": "Impossible d'écrire les métadonnées dans le dépôt : {}",
-        "es": "No se pudieron escribir los metadatos en el repositorio: {}"
+        "es": "No se pudieron escribir los metadatos en el repositorio: {}",
+        "id": "Tidak dapat menulis metadata ke repo: {}"
       },
       "metadata_edit_error": {
         "en": "Could not edit metadata: {}",
         "fr": "Impossible de modifier les métadonnées : {}",
-        "es": "No se pudieron editar los metadatos: {}"
+        "es": "No se pudieron editar los metadatos: {}",
+        "id": "Tidak dapat mengedit metadata: {}"
       },
       "resource_not_found": {
         "en": "Resource at URL {} was not found",
         "fr": "La ressource à l'URL {} n'a pas été trouvée",
-        "es": "No se encontró el recurso en la URL {}"
+        "es": "No se encontró el recurso en la URL {}",
+        "id": "Sumber daya di URL {} tidak ditemukan"
       },
       "unknown_serving_error": {
         "en": "Unknown error while serving {}",
         "fr": "Erreur inconnue lors du service de {}",
-        "es": "Error desconocido al servir {}"
+        "es": "Error desconocido al servir {}",
+        "id": "Kesalahan tidak dikenal saat menyajikan {}"
       },
       "burrito_metadata_shape_error": {
         "en": "Burrito metadata does not have the expected structure: {}",
         "fr": "Les métadonnées Burrito n'ont pas la structure attendue : {}",
-        "es": "Los metadatos Burrito no tienen la estructura esperada: {}"
+        "es": "Los metadatos Burrito no tienen la estructura esperada: {}",
+        "id": "Metadata burrito tidak memiliki struktur yang diharapkan: {}"
       },
       "missing_field": {
         "en": "Missing required field(s): {}",
         "fr": "Champ(s) obligatoire(s) manquant(s) : {}",
-        "es": "Falta(n) campo(s) obligatorio(s): {}"
+        "es": "Falta(n) campo(s) obligatorio(s): {}",
+        "id": "Bidang wajib tidak ada: {}"
       }
     },
     "video": {
       "audio_file_not_found": {
         "en": "Audio file not found: {}",
         "fr": "Fichier audio non trouvé : {}",
-        "es": "Archivo de audio no encontrado: {}"
+        "es": "Archivo de audio no encontrado: {}",
+        "id": "Berkas audio tidak ditemukan: {}"
       },
       "image_file_not_found": {
         "en": "Image file not found: {}",
         "fr": "Fichier image non trouvé : {}",
-        "es": "Archivo de imagen no encontrado: {}"
+        "es": "Archivo de imagen no encontrado: {}",
+        "id": "Berkas gambar tidak ditemukan: {}"
       },
       "video_content_not_found": {
         "en": "Video content not found: {} ({})",
         "fr": "Contenu vidéo non trouvé : {} ({})",
-        "es": "Contenido de vídeo no encontrado: {} ({})"
+        "es": "Contenido de vídeo no encontrado: {} ({})",
+        "id": "Konten video tidak ditemukan: {} ({})"
       },
       "video_create_error": {
         "en": "Failed to create video: {}",
         "fr": "Échec de création de la vidéo : {}",
-        "es": "No se pudo crear el vídeo: {}"
+        "es": "No se pudo crear el vídeo: {}",
+        "id": "Gagal membuat video: {}"
       }
     },
     "clients": {
       "no_client_for_storage_id": {
         "en": "No client found with this storage ID",
         "fr": "Aucun client trouvé avec cet identifiant de stockage",
-        "es": "No se encontró ningún cliente con este ID de almacenamiento"
+        "es": "No se encontró ningún cliente con este ID de almacenamiento",
+        "id": "Tidak ada klien dengan ID penyimpanan ini"
       },
       "settings_not_object": {
         "en": "JSON form does not have a settings key, or the settings value is not an object",
         "fr": "Le formulaire JSON n'a pas de clé settings, ou la valeur de settings n'est pas un objet",
-        "es": "El formulario JSON no tiene una clave settings, o el valor de settings no es un objeto"
+        "es": "El formulario JSON no tiene una clave settings, o el valor de settings no es un objeto",
+        "id": "Formulir JSON tidak memiliki kunci settings, atau nilai settings bukan objek"
       },
       "settings_written": {
         "en": "Settings written",
         "fr": "Paramètres enregistrés",
-        "es": "Configuración guardada"
+        "es": "Configuración guardada",
+        "id": "Pengaturan telah ditulis"
       },
       "metadata_load_error": {
         "en": "Could not load pankosmia metadata as string for {}: {}",
         "fr": "Impossible de charger les métadonnées pankosmia en tant que chaîne pour {} : {}",
-        "es": "No se pudieron cargar los metadatos de pankosmia como cadena para {}: {}"
+        "es": "No se pudieron cargar los metadatos de pankosmia como cadena para {}: {}",
+        "id": "Tidak dapat memuat metadata pankosmia sebagai string untuk {}: {}"
       },
       "metadata_parse_error": {
         "en": "Could not parse pankosmia metadata as JSON for {}: {}",
         "fr": "Impossible d'analyser les métadonnées pankosmia en JSON pour {} : {}",
-        "es": "No se pudieron analizar los metadatos de pankosmia como JSON para {}: {}"
+        "es": "No se pudieron analizar los metadatos de pankosmia como JSON para {}: {}",
+        "id": "Tidak dapat mengurai metadata pankosmia sebagai JSON untuk {}: {}"
       }
     },
     "app_state": {
       "lemma_params_missing": {
         "en": "At least one of target, source and lemma must be provided",
         "fr": "Au moins un des paramètres target, source et lemma doit être fourni",
-        "es": "Debe proporcionarse al menos uno de target, source y lemma"
+        "es": "Debe proporcionarse al menos uno de target, source y lemma",
+        "id": "Setidaknya salah satu dari target, source, dan lemma harus diberikan"
       },
       "bcv_state_parse_error": {
         "en": "Could not parse bcv state as JSON object: {}",
         "fr": "Impossible d'analyser l'état bcv en tant qu'objet JSON : {}",
-        "es": "No se pudo analizar el estado bcv como objeto JSON: {}"
+        "es": "No se pudo analizar el estado bcv como objeto JSON: {}",
+        "id": "Tidak dapat mengurai status bcv sebagai objek JSON: {}"
       },
       "bcv_invalid_book": {
         "en": "Book code must be 3 characters, each a digit 1-6 or an upper case letter",
         "fr": "Le code de livre doit comporter 3 caractères, chacun étant un chiffre 1-6 ou une lettre majuscule",
-        "es": "El código de libro debe tener 3 caracteres, cada uno un dígito 1-6 o una letra mayúscula"
+        "es": "El código de libro debe tener 3 caracteres, cada uno un dígito 1-6 o una letra mayúscula",
+        "id": "Kode buku harus 3 karakter, masing-masing berupa angka 1-6 atau huruf kapital"
       },
       "bcv_invalid_numbers": {
         "en": "Chapter and verse values must be positive integers",
         "fr": "Les valeurs de chapitre et de verset doivent être des entiers positifs",
-        "es": "Los valores de capítulo y versículo deben ser enteros positivos"
+        "es": "Los valores de capítulo y versículo deben ser enteros positivos",
+        "id": "Nilai pasal dan ayat harus berupa bilangan bulat positif"
       }
     },
     "content_utils": {
       "metadata_template_read_error": {
         "en": "Could not read content metadata template '{}': {}",
         "fr": "Impossible de lire le modèle de métadonnées de contenu '{}' : {}",
-        "es": "No se pudo leer la plantilla de metadatos de contenido '{}': {}"
+        "es": "No se pudo leer la plantilla de metadatos de contenido '{}': {}",
+        "id": "Tidak dapat membaca templat metadata konten '{}': {}"
       },
       "template_file_read_error": {
         "en": "Could not read file {} for content template '{}': {}",
         "fr": "Impossible de lire le fichier {} du modèle de contenu '{}' : {}",
-        "es": "No se pudo leer el archivo {} de la plantilla de contenido '{}': {}"
+        "es": "No se pudo leer el archivo {} de la plantilla de contenido '{}': {}",
+        "id": "Tidak dapat membaca berkas {} untuk templat konten '{}': {}"
       },
       "filenames_json_error": {
         "en": "Could not turn filenames array into JSON string: {}",
         "fr": "Impossible de convertir le tableau de noms de fichiers en chaîne JSON : {}",
-        "es": "No se pudo convertir la matriz de nombres de archivo a cadena JSON: {}"
+        "es": "No se pudo convertir la matriz de nombres de archivo a cadena JSON: {}",
+        "id": "Tidak dapat mengubah larik nama berkas menjadi string JSON: {}"
       },
       "templates_json_error": {
         "en": "Could not turn templates array into JSON string: {}",
         "fr": "Impossible de convertir le tableau de modèles en chaîne JSON : {}",
-        "es": "No se pudo convertir la matriz de plantillas a cadena JSON: {}"
+        "es": "No se pudo convertir la matriz de plantillas a cadena JSON: {}",
+        "id": "Tidak dapat mengubah larik templat menjadi string JSON: {}"
       },
       "versifications_json_error": {
         "en": "Could not turn versifications array into JSON string: {}",
         "fr": "Impossible de convertir le tableau de versifications en chaîne JSON : {}",
-        "es": "No se pudo convertir la matriz de versificaciones a cadena JSON: {}"
+        "es": "No se pudo convertir la matriz de versificaciones a cadena JSON: {}",
+        "id": "Tidak dapat mengubah larik skema ayat menjadi string JSON: {}"
       },
       "resource_content_read_error": {
         "en": "Could not read resource content: {}",
         "fr": "Impossible de lire le contenu de la ressource : {}",
-        "es": "No se pudo leer el contenido del recurso: {}"
+        "es": "No se pudo leer el contenido del recurso: {}",
+        "id": "Tidak dapat membaca konten sumber daya: {}"
       },
       "bad_resource_path": {
         "en": "Bad resource path",
         "fr": "Mauvais chemin de ressource",
-        "es": "Ruta de recurso incorrecta"
+        "es": "Ruta de recurso incorrecta",
+        "id": "Jalur sumber daya salah"
       },
       "versification_read_error": {
         "en": "Could not read versification file for '{}': {}",
         "fr": "Impossible de lire le fichier de versification de '{}' : {}",
-        "es": "No se pudo leer el archivo de versificación de '{}': {}"
+        "es": "No se pudo leer el archivo de versificación de '{}': {}",
+        "id": "Tidak dapat membaca berkas skema ayat untuk '{}': {}"
       }
     },
     "html": {
       "bg_not_hex": {
         "en": "BG is not 6 hex values: {}",
         "fr": "BG n'est pas composé de 6 valeurs hexadécimales : {}",
-        "es": "BG no son 6 valores hexadecimales: {}"
+        "es": "BG no son 6 valores hexadecimales: {}",
+        "id": "BG bukan 6 nilai heksadesimal: {}"
       },
       "bad_path": {
         "en": "Bad path: {}",
         "fr": "Mauvais chemin : {}",
-        "es": "Ruta incorrecta: {}"
+        "es": "Ruta incorrecta: {}",
+        "id": "Jalur salah: {}"
       }
     },
     "system": {
       "log_read_error": {
         "en": "Could not read log file at {}: {}",
         "fr": "Impossible de lire le fichier journal à {} : {}",
-        "es": "No se pudo leer el archivo de registro en {}: {}"
+        "es": "No se pudo leer el archivo de registro en {}: {}",
+        "id": "Tidak dapat membaca berkas log di {}: {}"
       },
       "no_log_file": {
         "en": "No log file configured",
         "fr": "Aucun fichier journal configuré",
-        "es": "No hay ningún archivo de registro configurado"
+        "es": "No hay ningún archivo de registro configurado",
+        "id": "Tidak ada berkas log yang dikonfigurasi"
       }
     }
   },
@@ -1440,74 +1630,92 @@
   "library": {
     "pankosmia-rcl": {
       "need_ffmpeg": {
-        "en": "This feature needs a system plugin (FFmpeg) to work. Download below or manage system plugins in the settings at any time."
+        "en": "This feature needs a system plugin (FFmpeg) to work. Download below or manage system plugins in the settings at any time.",
+        "id": "Fitur ini memerlukan plugin sistem (FFmpeg) agar dapat berfungsi. Unduh di bawah ini atau kelola plugin sistem di pengaturan kapan saja."
       },
       "need_pdf_engine": {
-        "en": "PDF Publisher needs a system plugin (render engine) to work. Download below or manage system plugins in the settings at any time."
+        "en": "PDF Publisher needs a system plugin (render engine) to work. Download below or manage system plugins in the settings at any time.",
+        "id": "PDF Publisher memerlukan plugin sistem (mesin render) agar dapat berfungsi. Unduh di bawah ini atau kelola plugin sistem di pengaturan kapan saja."
       },
       "tooltip_offline_mode": {
         "en": "Switch the app online to use this feature",
-        "fr": "Passez l'application en ligne pour utiliser cette fonctionnalité"
+        "fr": "Passez l'application en ligne pour utiliser cette fonctionnalité",
+        "id": "Ubah aplikasi ke mode daring untuk menggunakan fitur ini"
       },
       "download_unavailable_tip": {
         "en": "Unavailable in web browser",
-        "fr": "Indisponible dans le navigateur web"
+        "fr": "Indisponible dans le navigateur web",
+        "id": "Tidak tersedia di peramban web"
       },
       "download_unavailable": {
         "en": "Unavailable",
-        "fr": "Indisponible"
+        "fr": "Indisponible",
+        "id": "Tidak tersedia"
       },
       "download_checking": {
         "en": "Checking…",
-        "fr": "Vérification…"
+        "fr": "Vérification…",
+        "id": "Memeriksa…"
       },
       "download": {
         "en": "Download",
-        "fr": "Télécharger"
+        "fr": "Télécharger",
+        "id": "Unduh"
       },
       "download_installed": {
         "en": "Installed",
-        "fr": "Installé"
+        "fr": "Installé",
+        "id": "Terpasang"
       },
       "download_retry": {
         "en": "Retry Download",
-        "fr": "Réessayer le téléchargement"
+        "fr": "Réessayer le téléchargement",
+        "id": "Coba Unduh Lagi"
       },
       "download_percent_complete": {
         "en": "complete",
-        "fr": "terminé"
+        "fr": "terminé",
+        "id": "selesai"
       },
       "download_downloading": {
         "en": "Downloading…",
-        "fr": "Téléchargement…"
+        "fr": "Téléchargement…",
+        "id": "Mengunduh…"
       },
       "download_failed": {
         "en": "Download failed",
-        "fr": "Échec du téléchargement"
+        "fr": "Échec du téléchargement",
+        "id": "Unduhan gagal"
       },
       "download_installing": {
         "en": "Installing...",
-        "fr": "Installation..."
+        "fr": "Installation...",
+        "id": "Memasang..."
       },
       "need_firefox": {
         "en": "You need to download a render engine to print PDFs. Manage system plugins at any time from the app settings.",
-        "fr": "Vous devez télécharger un moteur de rendu pour imprimer des PDFs. Gérez les plugins système à tout moment depuis les paramètres de l'app."
+        "fr": "Vous devez télécharger un moteur de rendu pour imprimer des PDFs. Gérez les plugins système à tout moment depuis les paramètres de l'app.",
+        "id": "Anda perlu mengunduh mesin render untuk mencetak PDF. Kelola plugin sistem kapan saja dari pengaturan aplikasi."
       },
       "Firefox_not_installed": {
         "en": "System plugin required",
-        "fr": "Plugin système nécessaire"
+        "fr": "Plugin système nécessaire",
+        "id": "Plugin sistem diperlukan"
       },
       "unknown": {
         "en": "Unknown",
-        "fr": "Inconnu"
+        "fr": "Inconnu",
+        "id": "Tidak diketahui"
       },
       "row_download": {
         "en": "Download",
-        "fr": "Télécharger"
+        "fr": "Télécharger",
+        "id": "Unduh"
       },
       "row_resource_code": {
         "en": "Code",
-        "fr": "Code"
+        "fr": "Code",
+        "id": "Kode"
       },
       "row_description": {
         "en": "Description",
@@ -1552,79 +1760,96 @@
         "id": "Kode Bahasa"
       },
       "lang_name": {
-        "en": "Language name"
+        "en": "Language name",
+        "id": "Nama bahasa"
       },
       "lang_code_bcp47_list": {
         "en": " From standard list",
-        "fr": " À partir de la liste standard "
+        "fr": " À partir de la liste standard ",
+        "id": " Dari daftar standar"
       },
       "lang_code_burrito": {
         "en": " From another document",
-        "fr": " À partir d'un autre document"
+        "fr": " À partir d'un autre document",
+        "id": " Dari dokumen lain"
       },
       "lang_code_custom_language": {
         "en": " Create custom language",
-        "fr": " Créer une langue personnalisée"
+        "fr": " Créer une langue personnalisée",
+        "id": " Buat bahasa khusus"
       },
       "description_bcp47_list": {
         "en": "Choose a standard language code from the list.",
-        "fr": "Choisissez un code standard  à partir de la liste."
+        "fr": "Choisissez un code standard  à partir de la liste.",
+        "id": "Pilih kode bahasa standar dari daftar."
       },
       "description_lang_code_burrito": {
         "en": "Copy language details from an existing document.",
-        "fr": "Copiez les informations linguistiques d'un autre document."
+        "fr": "Copiez les informations linguistiques d'un autre document.",
+        "id": "Salin detail bahasa dari dokumen yang sudah ada."
       },
       "description_custom_language": {
         "en": "Supply your own custom language name and code.",
-        "fr": "Fournissez votre propre nom et code de langue. "
+        "fr": "Fournissez votre propre nom et code de langue. ",
+        "id": "Berikan nama dan kode bahasa khusus Anda sendiri."
       },
       "local_project": {
         "en": "Local projects",
         "fr": "Les projets locaux",
-        "es": "Projectos locales"
+        "es": "Projectos locales",
+        "id": "Proyek lokal"
       },
       "burrito_resources": {
         "en": "Resources",
         "fr": "Ressources",
-        "es": "Recursos"
+        "es": "Recursos",
+        "id": "Sumber daya"
       },
       "choose_language": {
         "en": "Choose language",
         "fr": "Choisir langue",
-        "es": "Elige el idioma"
+        "es": "Elige el idioma",
+        "id": "Pilih bahasa"
       },
       "helper_language_code": {
         "en": "\"x-\" followed by 3 lowercase letters",
-        "fr": "\"x-\" suivi de 3 lettres minuscules (a-z)"
+        "fr": "\"x-\" suivi de 3 lettres minuscules (a-z)",
+        "id": "\"x-\" diikuti 3 huruf kecil"
       },
       "helper_versification": {
         "en": "Defines the system of chapters and verses",
-        "fr": "Définit le système des chapitres et des versets"
+        "fr": "Définit le système des chapitres et des versets",
+        "id": "Menentukan sistem pasal dan ayat"
       },
       "document": {
         "en": "Document",
         "fr": "Document",
-        "es": "Documento"
+        "es": "Documento",
+        "id": "Dokumen"
       },
       "title_section_burrito": {
         "en": "Copy from",
         "fr": "Copier depuis",
-        "es": "Copiar desde"
+        "es": "Copiar desde",
+        "id": "Salin dari"
       },
       "language": {
         "en": "Language",
         "fr": "Langue",
-        "es": "Idioma"
+        "es": "Idioma",
+        "id": "Bahasa"
       },
       "choose_versification": {
         "en": "Choose versification",
         "fr": "Choix de la versification",
-        "es": "Elige el tipo de versificación"
+        "es": "Elige el tipo de versificación",
+        "id": "Pilih skema ayat"
       },
       "text_versification": {
         "en": "The way a Bible is divided into books, chapters and verses is not exactly the same in every culture and historical period. For example, the text of the book of Malachi does not have the same number of chapters depending on the country and the church tradition in which you find yourself. This is often the case for the Old Testament, especially in the book of Psalms. These different ways to divide up a text do not affect the text itself, which is unchanged. Before starting a Bible project, it is therefore important to pick the correct divisions (or 'versification'), to make your work easier. You can change this choice later.",
         "fr": "La division de la Bible en livres, chapitres et versets n'est pas exactement la même dans toutes les cultures du monde, ni à toutes les époques. Par exemple, le texte du livre de Malachie n'a pas le même nombre de chapitres selon le pays et la tradition ecclésiale dans laquelle vous vous trouvez ; c'est souvent le cas dans l'Ancien Testament, notamment dans le livre des Psaumes. Ces divisions, même si elles diffèrent entre elles, n'affectent pas le texte lui-même, qui reste le même. Avant d'entamer un projet biblique, il est donc important de bien choisir le système de division qui vous convient, pour faciliter le travail. Vous pourrez revenir sur cette décision plus tard.",
-        "es": "La forma en que la Biblia se divide en libros, capítulos y versículos no es exactamente la misma en todas las culturas y períodos históricos. Por ejemplo, el texto del libro de Malaquías no tiene el mismo número de capítulos según el país y la tradición eclesiástica en la que te encuentres. Esto suele ocurrir en el Antiguo Testamento, especialmente en el libro de los Salmos. Estas diferentes formas de dividir un texto no afectan al texto en sí, que permanece inalterado. Por lo tanto, antes de comenzar un proyecto bíblico, es importante elegir las divisiones correctas (o 'versificación') para facilitar tu trabajo. Puedes cambiar esta elección más adelante."
+        "es": "La forma en que la Biblia se divide en libros, capítulos y versículos no es exactamente la misma en todas las culturas y períodos históricos. Por ejemplo, el texto del libro de Malaquías no tiene el mismo número de capítulos según el país y la tradición eclesiástica en la que te encuentres. Esto suele ocurrir en el Antiguo Testamento, especialmente en el libro de los Salmos. Estas diferentes formas de dividir un texto no afectan al texto en sí, que permanece inalterado. Por lo tanto, antes de comenzar un proyecto bíblico, es importante elegir las divisiones correctas (o 'versificación') para facilitar tu trabajo. Puedes cambiar esta elección más adelante.",
+        "id": "Cara sebuah Alkitab dibagi menjadi kitab, pasal, dan ayat tidak persis sama di setiap budaya dan periode sejarah. Misalnya, teks kitab Malakhi tidak memiliki jumlah pasal yang sama tergantung pada negara dan tradisi gereja tempat Anda berada. Hal ini sering terjadi pada Perjanjian Lama, terutama pada kitab Zabur. Perbedaan cara membagi teks ini tidak memengaruhi teks itu sendiri, yang tetap tidak berubah. Sebelum memulai proyek Alkitab, penting untuk memilih pembagian yang benar (atau 'skema ayat') agar pekerjaan Anda lebih mudah. Anda dapat mengubah pilihan ini nanti."
       },
       "versification_scheme": {
         "en": "Versification scheme",
@@ -1658,11 +1883,13 @@
       },
       "back_button": {
         "en": "Back",
-        "fr": "Retour"
+        "fr": "Retour",
+        "id": "Kembali"
       },
       "next_button": {
         "en": "Next",
-        "fr": "Suivant"
+        "fr": "Suivant",
+        "id": "Berikutnya"
       },
       "create": {
         "en": "Create",
@@ -1671,13 +1898,16 @@
         "id": "Buat"
       },
       "legacy": {
-        "en": "Legacy"
+        "en": "Legacy",
+        "id": "Legacy"
       },
       "native": {
-        "en": "Native"
+        "en": "Native",
+        "id": "Native"
       },
       "origin": {
-        "en": "Origin"
+        "en": "Origin",
+        "id": "Asal"
       },
       "cancel": {
         "en": "Cancel",
@@ -1693,7 +1923,8 @@
       },
       "catalog_empty": {
         "en": "No resources found.",
-        "es": "No se encontraron recursos."
+        "es": "No se encontraron recursos.",
+        "id": "Sumber daya tidak ditemukan."
       },
       "row_name": {
         "en": "Name",
@@ -1704,140 +1935,174 @@
       "show_more": {
         "en": "Show more",
         "fr": "Afficher plus",
-        "es": "Mostrar más"
+        "es": "Mostrar más",
+        "id": "Tampilkan lebih banyak"
       },
       "show_less": {
         "en": "Show less",
         "fr": "Afficher moins",
-        "es": "Mostrar menos"
+        "es": "Mostrar menos",
+        "id": "Tampilkan lebih sedikit"
       },
       "unspecified": {
         "en": "Unspecified",
-        "fr": "Non spécifié"
+        "fr": "Non spécifié",
+        "id": "Tidak ditentukan"
       },
       "all_rights_reserved": {
         "en": "All rights reserved",
-        "fr": "Tous droits réservés"
+        "fr": "Tous droits réservés",
+        "id": "Hak cipta dilindungi"
       },
       "public_domain": {
         "en": "Public domain",
-        "fr": "Domaine Public"
+        "fr": "Domaine Public",
+        "id": "Domain publik"
       },
       "author_name": {
         "en": "Author or organisation name",
-        "fr": "Nom"
+        "fr": "Nom",
+        "id": "Nama penulis atau organisasi"
       },
       "year": {
         "en": "Year",
-        "fr": "Année"
+        "fr": "Année",
+        "id": "Tahun"
       },
       "copyright": {
         "en": "Copyright",
-        "fr": "Droits d'auteur"
+        "fr": "Droits d'auteur",
+        "id": "Hak cipta"
       },
       "my_project": {
         "en": "My Projects",
-        "fr": "Mes Projets"
+        "fr": "Mes Projets",
+        "id": "Proyek Saya"
       },
       "pdf_publisher": {
         "en": "PDF publisher",
-        "fr": "Éditeur PDF"
+        "fr": "Éditeur PDF",
+        "id": "PDF publisher"
       },
       "content_manager": {
         "en": "Content manager",
-        "fr": "Gestionnaire de contenu"
+        "fr": "Gestionnaire de contenu",
+        "id": "Pengelola konten"
       },
       "setting": {
         "en": "Settings",
-        "fr": "Paramètres"
+        "fr": "Paramètres",
+        "id": "Pengaturan"
       },
       "online_mode": {
         "en": "Online mode",
-        "fr": "Mode en ligne"
+        "fr": "Mode en ligne",
+        "id": "Mode daring"
       },
       "add_workspace": {
         "en": "Add to Workspace",
-        "fr": "Ajouter à l'espace de travail"
+        "fr": "Ajouter à l'espace de travail",
+        "id": "Tambahkan ke Ruang Kerja"
       },
       "internet_required_title": {
         "en": "Switch to online mode?",
-        "fr": "Passer en mode en ligne ?"
+        "fr": "Passer en mode en ligne ?",
+        "id": "Beralih ke mode daring?"
       },
       "internet_required_message": {
         "en": "This feature requires an internet connection. If you continue, {app_name} will be switched to online mode.",
-        "fr": "Cette fonctionnalité nécessite une connexion internet. Si vous continuez, {app_name} sera basculé en mode en ligne."
+        "fr": "Cette fonctionnalité nécessite une connexion internet. Si vous continuez, {app_name} sera basculé en mode en ligne.",
+        "id": "Fitur ini memerlukan koneksi internet. Jika Anda melanjutkan, {app_name} akan dialihkan ke mode daring."
       },
       "accept": {
         "en": "Accept",
-        "fr": "Accepter"
+        "fr": "Accepter",
+        "id": "Terima"
       },
       "licenced": {
         "en": "Licenced",
-        "fr": "Licence"
+        "fr": "Licence",
+        "id": "Berlisensi"
       },
       "builder": {
         "en": "Builder",
-        "fr": "Constructeur"
+        "fr": "Constructeur",
+        "id": "Pembuat"
       },
       "order_holder_first": {
         "en": "Name Year, Licence",
-        "fr": "Nom Année, Licence"
+        "fr": "Nom Année, Licence",
+        "id": "Nama Tahun, Lisensi"
       },
       "order_year_first": {
         "en": "Year name, Licence",
-        "fr": "Année Nom, Licence"
+        "fr": "Année Nom, Licence",
+        "id": "Tahun Nama, Lisensi"
       },
       "licence": {
         "en": "Licence",
-        "fr": "Sous licence"
+        "fr": "Sous licence",
+        "id": "Lisensi"
       },
       "version": {
         "en": "Version",
-        "fr": "Version"
+        "fr": "Version",
+        "id": "Versi"
       },
       "preview": {
         "fr": "Aperçu",
-        "en": "Preview"
+        "en": "Preview",
+        "id": "Pratinjau"
       },
       "preview_incomplete": {
         "fr": "Aperçu incomplet",
-        "en": "Preview incomplete"
+        "en": "Preview incomplete",
+        "id": "Pratinjau belum lengkap"
       },
       "ltr": {
         "en": "Left-to-right (LTR)",
-        "fr": "Gauche à droite (LTR)"
+        "fr": "Gauche à droite (LTR)",
+        "id": "Kiri-ke-kanan (LTR)"
       },
       "rtl": {
         "en": "Right-to-left (RTL)",
-        "fr": "Droite à gauche (RTL)"
+        "fr": "Droite à gauche (RTL)",
+        "id": "Kanan-ke-kiri (RTL)"
       },
       "script_direction": {
         "en": "Script direction",
-        "fr": "Sens de lecture"
+        "fr": "Sens de lecture",
+        "id": "Arah aksara"
       },
       "year_helper": {
         "en": "YYYY or YYYY-YYYY",
-        "fr": "AAAA ou AAAA-AAAA"
+        "fr": "AAAA ou AAAA-AAAA",
+        "id": "YYYY atau YYYY-YYYY"
       },
       "none": {
         "en": "None",
-        "fr": "Aucun"
+        "fr": "Aucun",
+        "id": "Tidak ada"
       },
       "copyright_builder": {
         "en": "Copyright builder",
-        "fr": "Constructeur de copyright"
+        "fr": "Constructeur de copyright",
+        "id": "Pembuat hak cipta"
       },
       "name": {
         "en": "Name",
-        "fr": "Nom"
+        "fr": "Nom",
+        "id": "Nama"
       },
       "order": {
         "en": "Order",
-        "fr": "Ordre"
+        "fr": "Ordre",
+        "id": "Urutan"
       },
       "OK": {
         "en": "OK",
-        "fr": "OK"
+        "fr": "OK",
+        "id": "OK"
       },
       "details": {
         "en": "Details",
@@ -1865,11 +2130,13 @@
       },
       "dateUdapted": {
         "en": "Last update",
-        "fr": "Dernière mise à jour"
+        "fr": "Dernière mise à jour",
+        "id": "Pembaruan terakhir"
       },
       "error_data": {
         "en": "Error fetching data",
-        "fr": "Erreur lors de la récupération des données"
+        "fr": "Erreur lors de la récupération des données",
+        "id": "Kesalahan saat mengambil data"
       },
       "edit_mode": {
         "en": "Edit mode",
@@ -1885,43 +2152,53 @@
       },
       "edit_data": {
         "en": "Edit data",
-        "fr": "Modifier données"
+        "fr": "Modifier données",
+        "id": "Edit data"
       },
       "editing": {
         "en": "Editing...",
-        "fr": "Modification..."
+        "fr": "Modification...",
+        "id": "Mengedit..."
       },
       "search": {
         "en": "Search by name or abbreviation",
-        "fr": "Recherche par nom ou par abréviation"
+        "fr": "Recherche par nom ou par abréviation",
+        "id": "Cari berdasarkan nama atau singkatan"
       },
       "search_unique": {
         "en": "Search",
-        "fr": "Recherche"
+        "fr": "Recherche",
+        "id": "Cari"
       },
       "collections": {
         "en": "Collections",
-        "fr": "Collections"
+        "fr": "Collections",
+        "id": "Koleksi"
       },
       "my_projects": {
         "fr": "Mes projets",
-        "en": "My projects"
+        "en": "My projects",
+        "id": "Proyek saya"
       },
       "no_results": {
         "en": "No results",
-        "fr": "Aucun résultat"
+        "fr": "Aucun résultat",
+        "id": "Tidak ada hasil"
       },
       "update": {
         "en": "Update",
-        "fr": "Mettre à jour"
+        "fr": "Mettre à jour",
+        "id": "Perbarui"
       },
       "check_updates": {
         "en": "Check updates",
-        "fr": "Vérifier mises à jour"
+        "fr": "Vérifier mises à jour",
+        "id": "Periksa pembaruan"
       },
       "failed": {
         "en": "Failed",
-        "fr": "Echec"
+        "fr": "Echec",
+        "id": "Gagal"
       },
       "updated": {
         "en": "has been updated",
@@ -1930,15 +2207,18 @@
       },
       "updates_found": {
         "en": "%%COUNT%% available updates. Scroll through the list to update.",
-        "fr": "%%COUNT%% mises à jour disponibles. Parcourez la liste pour mettre à jour."
+        "fr": "%%COUNT%% mises à jour disponibles. Parcourez la liste pour mettre à jour.",
+        "id": "%%COUNT%% pembaruan tersedia. Gulir daftar untuk memperbarui."
       },
       "no_updates_found": {
         "en": "No updates available.",
-        "fr": "Aucune mise à jour disponible."
+        "fr": "Aucune mise à jour disponible.",
+        "id": "Tidak ada pembaruan yang tersedia."
       },
       "list_empty": {
         "en": "Nothing to display yet.",
-        "fr": "Rien à afficher pour le moment."
+        "fr": "Rien à afficher pour le moment.",
+        "id": "Belum ada yang ditampilkan."
       }
     }
   },
@@ -1984,11 +2264,13 @@
       },
       "online_mode": {
         "en": "Online",
-        "fr": "En ligne"
+        "fr": "En ligne",
+        "id": "Daring"
       },
       "tooltip_offline_mode": {
         "en": "{1} is offline by default. You should know that when the app is turned online, nothing is sent to internet in the background at your expense. You specifically need to do an internet-related action for data to travel. You are in control. This offline/online setting is specific to the app, and independent from your computer's network configuration. Both need to be active for data to travel.",
-        "fr": "{1} est hors ligne par défaut. Vous devez savoir que lorsque l'application est mise en ligne, aucune donnée n'est envoyée sur internet en arrière-plan à vos dépens. Vous devez spécifiquement faire une action liée à internet pour que des données soient transmises. Vous avez le contrôle. Ce paramètre hors-ligne/en ligne est propre à l'application, et indépendant de la configuration réseau de votre ordinateur. Les deux doivent être actifs pour que des données soient transmises."
+        "fr": "{1} est hors ligne par défaut. Vous devez savoir que lorsque l'application est mise en ligne, aucune donnée n'est envoyée sur internet en arrière-plan à vos dépens. Vous devez spécifiquement faire une action liée à internet pour que des données soient transmises. Vous avez le contrôle. Ce paramètre hors-ligne/en ligne est propre à l'application, et indépendant de la configuration réseau de votre ordinateur. Les deux doivent être actifs pour que des données soient transmises.",
+        "id": "{1} secara bawaan luring. Perlu Anda ketahui bahwa saat aplikasi diaktifkan daring, tidak ada yang dikirim ke internet di latar belakang dengan biaya Anda. Anda harus secara khusus melakukan tindakan yang berhubungan dengan internet agar data dapat berpindah. Anda yang memegang kendali. Pengaturan luring/daring ini khusus untuk aplikasi, dan tidak bergantung pada konfigurasi jaringan komputer Anda. Keduanya harus aktif agar data dapat berpindah."
       },
       "disconnected": {
         "en": "Disconnected",
@@ -2011,15 +2293,18 @@
       "beta_mode": {
         "en": "Beta β",
         "fr": "Bêta β",
-        "es": "Beta β"
+        "es": "Beta β",
+        "id": "Beta β"
       },
       "debug_mode": {
         "en": "Debug",
-        "fr": "Débug"
+        "fr": "Débug",
+        "id": "Debug"
       },
       "debug_mode_active": {
         "en": "Debug enabled",
-        "fr": "Débug activé"
+        "fr": "Débug activé",
+        "id": "Debug diaktifkan"
       }
     },
     "require_resources": {
@@ -2110,11 +2395,13 @@
       "title": {
         "en": "Images by Verse",
         "fr": "Images par verset",
-        "es": "Imágenes por versículo"
+        "es": "Imágenes por versículo",
+        "id": "Gambar per Ayat"
       },
       "no_images_found": {
         "en": "No images found for this verse",
-        "es": "No se encontraron imágenes para este versículo"
+        "es": "No se encontraron imágenes para este versículo",
+        "id": "Tidak ada gambar yang ditemukan untuk ayat ini"
       }
     }
   },
@@ -2122,7 +2409,8 @@
     "rhakos": {
       "title": {
         "en": "Rhakos RAG Chat",
-        "fr": "Rhakos : un client tchat RAG"
+        "fr": "Rhakos : un client tchat RAG",
+        "id": "Rhakos RAG Chat"
       }
     }
   },
@@ -2135,16 +2423,19 @@
       },
       "parascriptural/x-bcvvideo": {
         "en": "Local Video",
-        "fr": "Vidéo locale"
+        "fr": "Vidéo locale",
+        "id": "Video Lokal"
       },
       "parascriptural/x-translationplan": {
         "en": "Translation Template",
-        "fr": "Template de traduction"
+        "fr": "Template de traduction",
+        "id": "Templat Terjemahan"
       },
       "parascriptural/x-tcore": {
         "en": "tC4 checks",
         "fr": "Vérifications tC4",
-        "es": "Comprobaciones de tC4"
+        "es": "Comprobaciones de tC4",
+        "id": "Pemeriksaan tC4"
       },
       "parascriptural/x-bcvarticles": {
         "en": "Articles by Verse",
@@ -2229,15 +2520,18 @@
       },
       "peripheral/x-lexicon": {
         "en": "Lexicon",
-        "fr": "Lexique"
+        "fr": "Lexique",
+        "id": "Leksikon"
       },
       "peripheral/x-peripheralArticles": {
         "en": "Peripheral articles",
-        "fr": "Articles périphérique"
+        "fr": "Articles périphérique",
+        "id": "Artikel periferal"
       },
       "peripheral/x-printspec": {
         "en": "Print project",
-        "fr": "Projet d'impression"
+        "fr": "Projet d'impression",
+        "id": "Proyek cetak"
       }
     }
   },
@@ -2245,7 +2539,8 @@
   "branding": {
     "software": {
       "name": {
-        "en": "A Pankosmia App"
+        "en": "A Pankosmia App",
+        "id": "Aplikasi Pankosmia"
       }
     }
   }
