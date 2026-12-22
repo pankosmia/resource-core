@@ -83,25 +83,45 @@
         "fr": "Mauvais code de langue : {}",
         "es": "Código de idioma incorrecto: {}"
       },
+      "bad_typography_font_set": {
+        "en": "Bad font set name: {}",
+        "fr": "Mauvais nom d'ensemble de polices : {}",
+        "es": "Nombre de conjunto de fuentes incorrecto: {}"
+      },
+      "bad_typography_size": {
+        "en": "Bad typography size: {}",
+        "fr": "Mauvaise taille de typographie : {}",
+        "es": "Tamaño de tipografía incorrecto: {}"
+      },
+      "bad_typography_direction": {
+        "en": "Bad typography direction: {}",
+        "fr": "Mauvaise direction de typographie : {}",
+        "es": "Dirección de tipografía incorrecta: {}"
+      },
       "css_rewrite_error": {
         "en": "Could not rewrite CSS: {}",
         "fr": "Impossible de réécrire le CSS : {}",
         "es": "No se pudo reescribir el CSS: {}"
+      },
+      "unknown_typography_font": {
+        "en": "Unknown typography font: {}",
+        "fr": "Police de typographie inconnue : {}",
+        "es": "Fuente de tipografía desconocida: {}"
+      },
+      "unknown_typography_feature": {
+        "en": "Unknown typography feature '{}' for font '{}'",
+        "fr": "Fonctionnalité de typographie '{}' inconnue pour la police '{}'",
+        "es": "Función de tipografía '{}' desconocida para la fuente '{}'"
       },
       "dev_setting_not_found": {
         "en": "Dev setting '{}' not found",
         "fr": "Paramètre de développement '{}' non trouvé",
         "es": "Configuración de desarrollo '{}' no encontrada"
       },
-      "no_auth_request": {
-        "en": "No auth request record found for {}",
-        "fr": "Aucun enregistrement de demande d'authentification trouvé pour {}",
-        "es": "No se encontró ningún registro de solicitud de autenticación para {}"
-      },
-      "invalid_client_code": {
-        "en": "Invalid client code for {}",
-        "fr": "Code client invalide pour {}",
-        "es": "Código de cliente no válido para {}"
+      "dev_settings_not_object": {
+        "en": "Dev settings are not a JSON object",
+        "fr": "Les paramètres de développement ne sont pas un objet JSON",
+        "es": "La configuración de desarrollo no es un objeto JSON"
       },
       "language_settings_parse_error": {
         "en": "Could not parse language settings as JSON array: {}",
@@ -481,21 +501,6 @@
         "en": "Could not read from Gitea server: {}",
         "fr": "Impossible de lire depuis le serveur Gitea : {}",
         "es": "No se pudo leer del servidor Gitea: {}"
-      },
-      "proxy_error": {
-        "en": "Error from proxy {}: {}",
-        "fr": "Erreur du proxy {} : {}",
-        "es": "Error del proxy {}: {}"
-      },
-      "proxy_record_not_found": {
-        "en": "Could not find record for proxy '{}'",
-        "fr": "Impossible de trouver l'enregistrement du proxy '{}'",
-        "es": "No se pudo encontrar el registro del proxy '{}'"
-      },
-      "proxy_logout_error": {
-        "en": "Error on logout from proxy {}: {}",
-        "fr": "Erreur lors de la déconnexion du proxy {} : {}",
-        "es": "Error al cerrar sesión en el proxy {}: {}"
       }
     },
     "burrito": {
@@ -790,11 +795,6 @@
         "fr": "Impossible de créer les dossiers de contenu local : {}",
         "es": "No se pudieron crear los directorios de contenido local: {}"
       },
-      "unknown_endpoint_name": {
-        "en": "Unknown Gitea endpoint name: {}",
-        "fr": "Nom de point d'accès Gitea inconnu : {}",
-        "es": "Nombre de endpoint de Gitea desconocido: {}"
-      },
       "metadata_parse_error": {
         "en": "Could not parse metadata: {}",
         "fr": "Impossible d'analyser les métadonnées : {}",
@@ -851,6 +851,11 @@
         "en": "Image file not found: {}",
         "fr": "Fichier image non trouvé : {}",
         "es": "Archivo de imagen no encontrado: {}"
+      },
+      "video_content_not_found": {
+        "en": "Video content not found: {} ({})",
+        "fr": "Contenu vidéo non trouvé : {} ({})",
+        "es": "Contenido de vídeo no encontrado: {} ({})"
       },
       "video_create_error": {
         "en": "Failed to create video: {}",
@@ -959,33 +964,6 @@
         "en": "Bad path: {}",
         "fr": "Mauvais chemin : {}",
         "es": "Ruta incorrecta: {}"
-      }
-    },
-    "llm": {
-      "model_not_found": {
-        "en": "Could not find model '{}'",
-        "fr": "Impossible de trouver le modèle '{}'",
-        "es": "No se pudo encontrar el modelo '{}'"
-      },
-      "tokenizer_not_found": {
-        "en": "Could not find tokenizer at '{}'",
-        "fr": "Impossible de trouver le tokeniseur à '{}'",
-        "es": "No se pudo encontrar el tokenizador en '{}'"
-      },
-      "model_load_error": {
-        "en": "Could not load model: '{}'",
-        "fr": "Impossible de charger le modèle : '{}'",
-        "es": "No se pudo cargar el modelo: '{}'"
-      },
-      "tokenizer_load_error": {
-        "en": "Could not load tokenizer: '{}'",
-        "fr": "Impossible de charger le tokeniseur : '{}'",
-        "es": "No se pudo cargar el tokenizador: '{}'"
-      },
-      "prompt_failed": {
-        "en": "Prompt processing failed: '{}'",
-        "fr": "Échec du traitement de la requête : '{}'",
-        "es": "Falló el procesamiento del prompt: '{}'"
       }
     },
     "system": {
